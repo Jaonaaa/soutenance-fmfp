@@ -16,7 +16,9 @@ for i in range(count):
  ok,f=cap.read()
  if not ok:raise RuntimeError('Missing frame')
  t=i/fps-base
- if 44.1<=t<48:
+ # Keep the formatted annual-plan proof visible for the whole evidence modal.
+ # The source modal closes at 224.1 s; stop the overlay on that same transition.
+ if 44.1<=t<60.1:
   f[222:726,217:789]=plan[222:726,217:789]
  # Scroll the detail areas without moving the app's fixed controls.
  evidence_scroll_distance=0
