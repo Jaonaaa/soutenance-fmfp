@@ -6,25 +6,25 @@ Le brouillon entreprise reste non soumis. Le commentaire de l’évaluateur est 
 
 ## Montage et voix off
 
-Les temps sont comptés depuis le début de chaque clip. Ce texte sert de repère : vous pouvez le dire avec vos mots. Laissez l’image montrer les détails, sans expliquer chaque clic. Les cartons sont muets.
+Les temps sont comptés depuis le début de chaque clip. La voix suit les actions visibles : saisie, vérification, correction et recontrôle. Elle décrit chaque étape utile sans commenter les mouvements de souris. Les cartons sont muets.
 
 ### Clip 1 · Orientation · montage 0:00–0:29
 
 **00:00–00:07**
 
-L’entreprise veut former ses équipes à la sécurité et à la qualité des finitions.
+Dans le conseiller, je saisis le besoin de BEMA : former ses équipes textiles.
 
 **00:07–00:14**
 
-Le conseiller compare le besoin de l’entreprise aux guichets disponibles.
+J’ajoute les objectifs de sécurité et de qualité ainsi qu’un budget estimatif, puis je lance l’orientation.
 
 **00:14–00:22**
 
-Il recommande le guichet Requête individuelle, avec l’appel RIE39 affiché.
+La plateforme compare ce besoin aux dispositifs. Elle recommande le guichet Requête individuelle et affiche l’appel RIE39.
 
 **00:22–00:29**
 
-Avant de commencer, l’entreprise vérifie les conditions du guichet, notamment ses cotisations et son droit de tirage.
+J’ouvre les conditions du guichet pour vérifier les critères avant de commencer le dossier.
 
 ### Transition 1 · montage 0:29–0:32
 
@@ -34,43 +34,39 @@ Silence — carton « On prépare la demande ».
 
 **00:00–00:14**
 
-Une fois orientée, BEMA passe à la préparation de sa demande.
+Je reprends le guichet et l’appel RIE39, puis j’ouvre le brouillon de démonstration BEMA déjà préparé. Le secteur et le titre correspondent au besoin.
 
 **00:14–00:27**
 
-BEMA décrit son besoin, mais le résultat attendu reste vague. « Les équipes seront mieux formées à la sécurité et à la qualité. » Comment vérifier leurs progrès ?
+Je renseigne la demande. Pour l’instant, le résultat attendu reste vague : « les équipes seront mieux formées ». On ne peut pas encore mesurer ce résultat.
 
 **00:27–00:43**
 
-BEMA précise le format de la formation et le nombre de participants, puis fixe un critère de mesure dans le cahier des charges.
+Je complète les objectifs d’apprentissage, le format en présentiel et les douze participants. Dans le cahier des charges, j’ajoute les modules de prévention des risques et de contrôle qualité textile.
 
 **00:43–00:57**
 
-BEMA complète le budget. Dans les annexes, le plan annuel et la lettre sont déjà joints. Il manque encore le CV.
+Je précise le contenu et la durée des modules, puis je définis le critère de réussite : neuf contrôles sur dix. Je renseigne les heures, les fournitures et la contribution de l’entreprise au budget.
 
-**00:57–01:12**
+**00:57–01:13**
 
-BEMA demande une relecture. Le conseiller propose de préciser le résultat attendu avec le critère des neuf contrôles sur dix. Il signale aussi que le CV obligatoire manque.
+Avant le dépôt, je demande au conseiller de relire le dossier et de repérer les points pouvant entraîner une réserve. Sa réponse relève le résultat trop vague, propose une cible mesurable et signale le CV manquant.
 
-**01:12–01:25**
+**01:13–01:27**
 
-BEMA reporte la cible dans les retombées attendues. Le même critère figure ainsi dans les deux rubriques, ce qui réduit le risque de réserve sur ce point.
+Je reprends la cible dans « Retombées attendues », puis je relance le contrôle. Le point sur le résultat est levé, mais l’audit bloque encore l’envoi parce que le CV n’est pas joint.
 
-**01:25–01:32**
+**01:27–01:48**
 
-Le contrôle de soumission confirme que le CV manquant bloque le dépôt.
+J’ouvre les annexes et ajoute un CV fictif volontairement incomplet. Le contrôle relève quatre écarts : les dates, des sections obligatoires, la mise en page et la signature.
 
-**01:32–01:46**
+**01:48–01:58**
 
-Avec un CV volontairement incomplet, le contrôle signale quatre points à corriger.
+Je remplace ce fichier par un CV fictif conforme au canevas. Le contrôle valide sa structure ; il ne juge ni les compétences du formateur ni l’authenticité de la signature.
 
-**01:46–02:02**
+**01:58–02:10**
 
-On remplace le fichier par un CV fictif au bon format. Le contrôle porte sur la présentation du document.
-
-**02:02–02:10**
-
-Le contrôle affiche « Dossier cohérent ». La demande reste en brouillon.
+Je vérifie les trois annexes, puis relance l’audit. Le dossier apparaît cohérent ; je le laisse en brouillon et je ne le soumets pas.
 
 ### Transition 2 · montage 2:42–2:44
 
@@ -80,35 +76,43 @@ Silence — carton « Place à l’évaluation ».
 
 **00:00–00:15**
 
-On retrouve le cas BEMA dans un dossier de test distinct. L’évaluateur l’examine pour préparer son avis.
+Je passe du côté de l’évaluateur, j’ouvre le dossier de test de BEMA, puis l’espace qui regroupe les outils d’analyse, de cohérence, de comparaison, d’appréciation et de dialogue.
 
-**00:15–00:58**
+**00:15–00:35**
 
-Le score général sert de repère pour l’analyse. La grille de l’évaluateur reste à remplir. Ici, il consulte la pièce associée à un constat pour vérifier ce que le dossier permet de confirmer.
+J’ouvre l’analyse du dossier. Le score indicatif donne un premier repère ; j’en ouvre le détail pour distinguer la prédiction historique, l’ajustement par les règles du FMFP et la grille humaine, qui reste à remplir.
+
+**00:35–00:58**
+
+Je parcours les quinze critères et les quatre rubriques. Pour le plan annuel, j’ouvre le point « À compléter », j’en lis le raisonnement, puis je consulte les extraits des pièces qui l’étayent. Ces éléments restent à confirmer par l’évaluateur.
 
 **00:58–01:22**
 
-Le contrôle rapproche les informations du dossier. Ici, il compare les objectifs, la durée et le nombre de participants. Les écarts signalés indiquent où regarder de plus près.
+Je referme les pièces et vérifie quelles données ont été contrôlées, ainsi que la couverture de la grille encore vide. Je passe ensuite à la cohérence, puis j’ouvre le module pour comparer ses objectifs, son public, sa durée et son lieu.
 
 **01:22–01:50**
 
-L’outil propose ensuite des dossiers similaires et explique ce qu’ils ont en commun avec le dossier examiné. L’évaluateur peut comparer les dates ou le nombre de participants pour juger si le rapprochement est pertinent.
+J’ouvre les dossiers comparables. Je regarde le rapprochement sémantique proposé par l’IA, puis le distingue de la similarité des textes. J’ouvre aussi la comparaison des formations pour vérifier les volumes et les périodes, puis consulte la méthode et ses limites.
 
 **01:50–02:02**
 
-L’assistant indique quelles pièces appuient le projet et quels points restent à vérifier. On confronte ensuite sa réponse aux documents.
+Dans le chat, je demande quelles pièces étayent la pertinence du projet et quels points restent à vérifier. Je lis la réponse contextualisée et confronte les éléments cités au dossier.
 
-**02:02–02:29**
+**02:02–02:10**
 
-Pour la rubrique « Pertinence », l’évaluateur demande une reformulation en deux phrases. La proposition relie la formation à la sécurité en atelier et à la qualité des finitions. Il la relit avant de la reprendre.
+J’ouvre l’appréciation assistée et parcours le brouillon organisé en cinq rubriques.
+
+**02:10–02:29**
+
+Dans « Pertinence », je demande une reformulation en deux phrases, liée à la sécurité et aux finitions, sans chiffre absent du dossier. Je relis la proposition avant de l’appliquer.
 
 **02:29–02:42**
 
-Après relecture, l’évaluateur reprend le texte dans la rubrique « Pertinence » et l’enregistre en brouillon.
+J’applique la reformulation à la rubrique, puis j’insère le brouillon dans l’appréciation de l’évaluateur.
 
 **02:42–02:54**
 
-Le commentaire est enregistré sans être envoyé. La grille est encore vide.
+J’enregistre le commentaire sans l’envoyer. À la fin, la grille reste vide et aucune décision n’est prise : l’avis demeure sous la responsabilité de l’évaluateur.
 
 ## Repères de réalisation
 

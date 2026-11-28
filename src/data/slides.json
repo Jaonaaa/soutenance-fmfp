@@ -161,10 +161,10 @@
     "durationSeconds": 30,
     "divider": false,
     "className": "",
-    "contentHtml": "<h2>Mon travail, du besoin à la solution</h2><div class=\"journey\"><div><span>01</span>Cadrer</div><div><span>02</span>Éprouver</div><div><span>03</span>Intégrer</div><div><span>04</span>Tester</div><div><span>05</span>Déployer</div></div><div class=\"duo compact\"><div class=\"role-card\"><h3>Itérations et revues</h3><p>Scrum adapté · backlog Trello · revue avec le tuteur.</p></div><div class=\"role-card\"><h3>Prévu et réalisé</h3><p>86 jours estimés pour 84 jours ouvrés ; réalisation plus longue, écart non quantifié.</p></div></div><div class=\"takeaway\">Risques ouverts : confidentialité · fiabilité du score</div><div class=\"dz p-tr\"><svg viewBox=\"0 0 90 90\"><g fill=\"none\" stroke=\"#242424\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"36\" cy=\"36\" r=\"22\" fill=\"#F2F6FC\"/><path d=\"M26 30c2-5 6-8 11-8\"/><path d=\"M52 53l22 22\" stroke-width=\"5\"/></g></svg></div>",
+    "contentHtml": "<h2>Mon travail, du besoin à la solution</h2><div class=\"journey\"><div><span>01</span>Cadrer</div><div><span>02</span>Éprouver</div><div><span>03</span>Intégrer</div><div><span>04</span>Tester</div><div><span>05</span>Déployer</div></div><div class=\"duo compact\"><div class=\"role-card\"><h3>Itérations et revues</h3><p>Scrum adapté · backlog Trello · revue avec le tuteur.</p></div><div class=\"role-card\"><h3>Prévu et réalisé</h3><p>86 jours de charge estimés · 84 jours ouvrés de stage.</p></div></div><div class=\"takeaway\">Risques ouverts : confidentialité · fiabilité du score</div><div class=\"dz p-tr\"><svg viewBox=\"0 0 90 90\"><g fill=\"none\" stroke=\"#242424\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"36\" cy=\"36\" r=\"22\" fill=\"#F2F6FC\"/><path d=\"M26 30c2-5 6-8 11-8\"/><path d=\"M52 53l22 22\" stroke-width=\"5\"/></g></svg></div>",
     "cue": "Avancer par étapes et vérifier avant de poursuivre.",
     "reminder": "86 jours est une estimation de charge initiale, pas une durée réelle mesurée. Le surplus n’est pas quantifiable avec les données disponibles. Le stage compte 84 jours ouvrés (8 juin – 2 octobre, hors 26 juin). Le budget valorise ces 84 jours à 64 000 Ar, soit 5 376 000 Ar.",
-    "transition": "Cette démarche se retrouve dans l’architecture : la plateforme et le service analytique ont chacun un rôle précis.",
+    "transition": "Voyons maintenant comment la plateforme et le service analytique se partagent le travail.",
     "narration": "J’ai avancé par itérations courtes, avec un backlog Trello et des revues avec mon tuteur. Le cadrage prévoyait 86 jours de charge pour 84 jours ouvrés de stage.",
     "sourceNumber": 14,
     "customImage": "img/revision-retour-10.svg"
@@ -199,7 +199,7 @@
     "cue": "Parler d’orientation, sans promettre l’éligibilité ni le financement.",
     "reminder": "Une orientation n’est ni une admission ni une décision de financement.",
     "transition": "Une fois le guichet repéré, BEMA peut préciser ce qu’elle attend de la formation.",
-    "narration": "BEMA décrit son besoin de formation. Le conseiller recommande le guichet Requête individuelle et affiche l’appel RIE39. L’entreprise peut consulter les conditions avant de commencer.",
+    "narration": "BEMA décrit son besoin de formation. Le conseiller l’oriente vers les requêtes individuelles et lui présente un appel à projets. L’entreprise peut ensuite en consulter les conditions.",
     "sourceNumber": 17,
     "customImage": "slides-numbered/slide-12.jpg"
   },
@@ -214,9 +214,9 @@
     "className": "",
     "contentHtml": "<h2>Le conseiller IA éclaire le dossier</h2><div class=\"product-view\"><button class=\"shot product-shot\" data-zoom=\"img/bema-chat-conseil.png\" aria-label=\"Agrandir : Conseiller IA · réponse fondée sur le dossier textile\"><img src=\"img/bema-chat-conseil.png\" alt=\"Conseiller IA · réponse fondée sur le dossier textile\" loading=\"lazy\"></button><div class=\"product-points\"><div><span>01</span><p>Demander les résultats observables</p></div><div><span>02</span><p>Relier sécurité et qualité au module</p></div><div><span>03</span><p>Retrouver la cible 9/10 du cahier des charges</p></div></div></div><div class=\"dz p-tr\"><svg viewBox=\"0 0 90 90\"><g fill=\"none\" stroke=\"#242424\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"45\" cy=\"45\" r=\"18\" fill=\"#DCE6F5\"/><circle cx=\"45\" cy=\"45\" r=\"7\" fill=\"#fff\"/><path d=\"M45 15v9M45 66v9M15 45h9M66 45h9M24 24l6 6M60 60l6 6M66 24l-6 6M30 60l-6 6\"/></g></svg></div>",
     "cue": "Le chat répond à partir des informations saisies dans le brouillon.",
-    "reminder": "Ne pas présenter la cible 9/10 comme un résultat déjà atteint. La réponse du chat est une piste à vérifier. Présenter le chat comme un complément de l’assistant du dossier.",
+    "reminder": "Ne pas présenter la cible 9/10 comme un résultat déjà atteint. L’évaluateur vérifie la réponse du chat dans le dossier. Présenter le chat comme un complément de l’assistant du dossier.",
     "transition": "Après l’objectif de formation, je passe aux pièces qui accompagnent le dossier.",
-    "narration": "Le conseiller reprend le critère déjà saisi dans le cahier des charges : appliquer correctement au moins neuf contrôles de sécurité et de qualité sur dix en mise en situation. BEMA s’en sert pour préciser le résultat attendu.",
+    "narration": "Le conseiller reprend l’objectif déjà inscrit dans le cahier des charges : appliquer correctement au moins neuf contrôles de sécurité et de qualité sur dix lors d’un examen en fin de formation. BEMA s’en sert pour préciser le résultat attendu.",
     "sourceNumber": 18,
     "customImage": "slides-numbered/slide-13.jpg"
   },

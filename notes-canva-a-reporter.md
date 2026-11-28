@@ -2,7 +2,7 @@
 
 **Repère de version locale :** le texte ci-dessous documente la version de 29 diapositives. Pour la présentation locale actuelle de 20 diapositives, consulter [le discours court](discours-soutenance-version-courte.md). Les modifications locales ne sont pas synchronisées avec les notes Canva.
 
-Version du 14 novembre 2026 · 29 diapositives, discours simplifié pour l’oral. Le cas textile présenté à la diapositive 7 revient dans les exemples et dans la démonstration vidéo de 5 min 36. Les notes orateur Canva doivent être reportées séparément : ce document ne confirme pas leur mise à jour.
+Version du 28 novembre 2026 · 29 diapositives, discours simplifié pour l’oral. Le cas textile présenté à la diapositive 7 revient dans les exemples et dans la démonstration vidéo de 5 min 38. Les notes orateur Canva doivent être reportées séparément : ce document ne confirme pas leur mise à jour.
 
 Ces phrases sont des repères, pas un texte à réciter. Garder les faits importants et les précautions, mais parler avec ses propres mots et à son rythme. Les repères orateur ne sont pas à lire. Faire une courte pause sur les diapositives qui ouvrent une partie. Les captures des diapositives 17 à 21 préparent la vidéo; elles ne sont pas une deuxième démonstration. Prononcer les lettres F-M-F-P séparément. Sur la diapositive 6, arrondir les durées à l’oral; les chiffres exacts restent affichés.
 
@@ -176,7 +176,7 @@ Le conseiller reprend le critère déjà saisi dans le cahier des charges : appl
 
 Transition : Voyons comment elle ajoute cette idée à son dossier.
 
-Repère orateur — ne pas lire : Ne pas présenter la cible 9/10 comme un résultat déjà atteint. La réponse du chat est une piste à vérifier. Présenter le chat comme un complément de l’assistant du dossier.
+Repère orateur — ne pas lire : Ne pas présenter la cible 9/10 comme un résultat déjà atteint. L’évaluateur vérifie la réponse du chat dans le dossier. Présenter le chat comme un complément de l’assistant du dossier.
 
 ## 19. Je vérifie le conseil sur le champ des retombées
 
@@ -210,13 +210,13 @@ Repère orateur — ne pas lire : Montrer les trois annexes et le résultat du c
 
 ## 22. Démonstration · du dépôt à l’évaluation
 
-Durée indicative : 5 min 36
+Durée indicative : 5 min 38
 
-La vidéo reprend d’abord la préparation de la demande, puis montre les outils de l’évaluateur. Tous les documents sont fictifs. La demande de l’entreprise n’est pas envoyée. L’évaluateur enregistre son commentaire sans l’envoyer et laisse la grille vide. Regardons comment il vérifie les informations avant de donner son avis.
+Je vais commenter les actions visibles. Côté entreprise, je reprends le guichet RIE39, complète le brouillon et le cahier des charges, demande au conseiller de repérer les risques de réserve, précise les retombées, puis contrôle et remplace le CV. Je vérifie les trois annexes et relance l’audit sans soumettre la demande. Côté évaluateur, j’ouvre l’analyse et les preuves, vérifie la cohérence du module, compare des dossiers, questionne l’assistant, puis relis et reformule l’appréciation. J’enregistre le commentaire sans envoi et laisse la grille vide. Les documents sont fictifs et aucune décision n’est prise. Le texte détaillé, calé sur les timecodes, est dans le [scénario de démonstration](video-demo-script.md).
 
 Transition : Après la vidéo, je vais parler des vérifications réalisées.
 
-Repère orateur — ne pas lire : Le montage des trois prises et des deux transitions dure 5 min 36. Les pièces sont fictives ; la demande entreprise reste non soumise. Le commentaire évaluateur est enregistré sans envoi, la grille reste vide et aucune décision n’est prise.
+Repère orateur — ne pas lire : Le montage des trois prises et des deux transitions dure 5 min 38. Les pièces sont fictives ; la demande entreprise reste non soumise. Le commentaire évaluateur est enregistré sans envoi, la grille reste vide et aucune décision n’est prise.
 
 ## 23. Preuves et limites
 
@@ -282,7 +282,7 @@ Repère orateur — ne pas lire : Marquer une pause après le message affiché. 
 
 ## Scénario de démonstration actuel
 
-Le montage complet dure **5 min 36** et réunit trois prises avec deux cartons de transition muets. Le MP4 est disponible dans `video/out/1&2&3.mp4` et dans le tiroir « Chronologie vidéo » de l’application locale de préparation. Le lecteur permet de vérifier le montage par séquence ; les textes de voix off, leurs repères temporels et les durées du montage sont éditables.
+Le montage complet dure **5 min 38** et réunit trois prises avec deux cartons de transition muets. Le MP4 est disponible dans `video/out/1&2&3.mp4` et dans le tiroir « Chronologie vidéo » de l’application locale de préparation. Le lecteur permet de vérifier le montage par séquence ; les textes de voix off, leurs repères temporels et les durées du montage sont éditables.
 
 - **Clip 1 · Orientation** : présenter le besoin textile, la proposition RIE39 et ses conditions. Une orientation ne vaut pas décision de financement.
 - **Clip 2 · Dépôt et contrôles** : suivre le même brouillon, lire la réponse contextualisée du conseiller, préciser la cible, contrôler le CV volontairement incomplet, le remplacer par le CV fictif conforme et finir sur les trois annexes avec « Dossier cohérent ». Ne pas soumettre.

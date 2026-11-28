@@ -58,7 +58,7 @@ J’ai pris les règles métier comme point de départ. Pour intégrer les autre
 
 J’ai avancé par itérations courtes, avec un backlog Trello et des revues avec mon tuteur. Le cadrage prévoyait 86 jours de charge pour 84 jours ouvrés de stage.
 
-*Transition* — Cette démarche se retrouve dans l’architecture : la plateforme et le service analytique ont chacun un rôle précis.
+*Transition* — Voyons maintenant comment la plateforme et le service analytique se partagent le travail.
 
 ## 11. Des responsabilités séparées
 
@@ -68,13 +68,13 @@ La plateforme gère les droits et le parcours. Le service analytique contrôle l
 
 ## 12. Avant le dépôt : trouver une orientation
 
-BEMA décrit son besoin de formation. Le conseiller recommande le guichet Requête individuelle et affiche l’appel RIE39. L’entreprise peut consulter les conditions avant de commencer.
+BEMA décrit son besoin de formation. Le conseiller l’oriente vers les requêtes individuelles et lui présente un appel à projets. L’entreprise peut ensuite en consulter les conditions.
 
 *Transition* — Une fois le guichet repéré, BEMA peut préciser ce qu’elle attend de la formation.
 
 ## 13. Le conseiller IA éclaire le dossier
 
-Le conseiller reprend le critère déjà saisi dans le cahier des charges : appliquer correctement au moins neuf contrôles de sécurité et de qualité sur dix en mise en situation. BEMA s’en sert pour préciser le résultat attendu.
+Le conseiller reprend l’objectif déjà inscrit dans le cahier des charges : appliquer correctement au moins neuf contrôles de sécurité et de qualité sur dix lors d’un examen en fin de formation. BEMA s’en sert pour préciser le résultat attendu.
 
 *Transition* — Après l’objectif de formation, je passe aux pièces qui accompagnent le dossier.
 
@@ -86,9 +86,9 @@ J’ai testé le contrôle avec un CV incomplet. Il signale quatre points à cor
 
 ## 15. Vérifier les trois annexes avant l’envoi
 
-Les trois annexes sont présentes et la demande reste en brouillon. Je passe maintenant à la démonstration : vous verrez la préparation côté entreprise, puis les outils de l’évaluateur.
+Les trois annexes sont présentes et la demande reste en brouillon. Pendant la vidéo, je reprends les actions dans l’ordre : je retrouve le guichet Requête individuelle et l’appel RIE39, complète le brouillon et le cahier des charges, demande une relecture au conseiller, précise les retombées, puis contrôle et remplace le CV. Je vérifie les trois pièces et l’audit sans soumettre le dossier. Côté évaluateur, j’ouvre l’analyse et ses preuves, contrôle la cohérence du module, compare des dossiers, interroge l’assistant, puis reformule et enregistre l’appréciation. La grille reste vide. Les documents sont fictifs.
 
-*[Lancer et commenter la démonstration de 5 min 38.]*
+*[Lancer la démonstration de 5 min 38 et suivre le texte oral synchronisé dans le [scénario détaillé](video-demo-script.md).]*
 
 *Transition* — Après cette démonstration, revenons aux vérifications réalisées.
 

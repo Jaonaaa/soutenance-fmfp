@@ -728,24 +728,38 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
   object-fit: contain;
 }
 .speech-document-demo {
+  display: grid;
+  width: 100%;
   margin-top: 16px;
   padding: 12px 15px;
   border: 1px solid #dce7f5;
   border-radius: 8px;
   background: #f5f8fc;
   color: #304e76;
+  text-align: left;
+  cursor: pointer;
 }
-.speech-document-demo summary { cursor: pointer; font: 650 14px/1.5 system-ui, sans-serif; }
-.speech-document-demo summary span { margin-left: 6px; color: #526481; font-weight: 450; }
-.speech-document-clip h4 { margin: 15px 0 6px; font: 650 14px/1.4 system-ui, sans-serif; }
-.speech-document-clip p { margin-bottom: 8px; color: #303b4c; font-size: .9em; }
-.speech-document-clip time {
+.speech-document-demo:hover { border-color: #a9bfdc; background: #edf4fd; }
+.speech-document-demo span { font: 650 14px/1.5 system-ui, sans-serif; }
+.speech-document-demo small { margin-top: 3px; color: #526481; font: 450 12px/1.5 system-ui, sans-serif; }
+.demo-speech-heading { margin: 0 0 28px; padding: 0 0 20px; border-bottom: 1px solid #e8ecf2; }
+.demo-speech-heading .eyebrow { color: #64748b; font: 700 10px/1.3 system-ui, sans-serif; letter-spacing: .12em; }
+.demo-speech-heading h2 { margin: 7px 0 5px; color: #242930; font: 700 clamp(24px, 2.2vw, 32px)/1.2 system-ui, sans-serif; letter-spacing: -.025em; }
+.demo-speech-heading p { color: #64748b; font: 400 14px/1.5 system-ui, sans-serif; }
+.demo-speech-section h3 { margin: 0 0 12px; color: #263244; font: 700 22px/1.3 Georgia, serif; }
+.demo-speech-section .demo-speech-cue { margin: 0 0 13px; color: #303b4c; font-size: .9em; }
+.demo-speech-cue time {
   display: inline-block;
-  margin-right: 8px;
+  min-width: 84px;
+  margin-right: 10px;
   color: var(--app-blue);
   font: 650 12px/1.5 system-ui, sans-serif;
   font-variant-numeric: tabular-nums;
 }
+.demo-speech-thumbnail { position: sticky; top: 8px; }
+.demo-speech-thumbnail .speech-slide-thumbnail-image { aspect-ratio: 16 / 9; }
+.demo-speech-thumbnail img { width: 100%; height: 100%; border-radius: 5px; object-fit: cover; }
+.demo-speech-preview { z-index: 1; }
 @media (max-width: 760px) {
   .speech-document-launch { width: 38px; padding: 0; }
   .speech-document-launch span { display: none; }

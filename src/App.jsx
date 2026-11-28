@@ -216,6 +216,7 @@ function App() {
   const playerShellRef = useRef(null);
   const activeCueRef = useRef(null);
   const speechDocumentRef = useRef(null);
+  const demoSpeechRef = useRef(null);
 
   const slide = slides[slideIndex];
   const scene = videoScenes.find((item) => item.id === sceneId) || videoScenes[0];
@@ -315,6 +316,11 @@ function App() {
     dialog.showModal();
     dialog.querySelector('.speech-document-scroll').focus();
   };
+  const openDemoSpeech = () => {
+    const dialog = demoSpeechRef.current;
+    dialog.showModal();
+    dialog.querySelector('.speech-document-scroll').focus();
+  };
   const editScene = (id, patch) => setSceneEdits((current) => ({
     ...current,
     [id]: { ...current[id], ...patch },
@@ -407,6 +413,7 @@ function App() {
         <div className="stage-actions" role="group" aria-label="Commandes de présentation">
           <button className="rehearsal-launch" onClick={() => { setRehearsal(true); setRehearsalPlaying(false); openDrawer('narration'); }}><Icon name="repeat" /><span>Répéter</span></button>
           <button className="speech-document-launch" onClick={openSpeechDocument} aria-haspopup="dialog" aria-label="Lire le discours complet" title="Lire le discours complet"><Icon name="note" /><span>Discours complet</span></button>
+          <button className="speech-document-launch demo-document-launch" onClick={openDemoSpeech} aria-haspopup="dialog" aria-label="Lire le discours de démonstration" title="Lire le discours de démonstration"><Icon name="play" /><span>Discours démo</span></button>
           <div className="view-switch" role="group" aria-label="Affichage des diapositives">
             {!compact && <button className={viewMode === 'compare' ? 'active' : ''} onClick={() => setViewMode('compare')} aria-pressed={viewMode === 'compare'} aria-label="Comparer les deux rendus" title="Comparer les deux rendus"><Icon name="compare" /><span>Comparer</span></button>}
             <button className={viewMode === 'maquette' ? 'active' : ''} onClick={() => setViewMode('maquette')} aria-pressed={viewMode === 'maquette'} aria-label="Afficher la maquette" title="Afficher la maquette"><Icon name="pen" /><span>Maquette</span></button>
@@ -626,13 +633,13 @@ function App() {
       )}
 
       {notice && <div className="notice" role="status"><span>{notice}</span><button onClick={() => setNotice('')} aria-label="Fermer le message">×</button></div>}
-      <SpeechDocument dialogRef={speechDocumentRef} slideEdits={slideEdits} sceneEdits={sceneEdits} videoSeconds={totalVideoSeconds} />
+      <SpeechDocument dialogRef={speechDocumentRef} demoDialogRef={demoSpeechRef} openDemoSpeech={openDemoSpeech} slideEdits={slideEdits} sceneEdits={sceneEdits} videoSeconds={totalVideoSeconds} />
       {zoomImage && <div className="app-zoom" role="dialog" aria-modal="true" aria-label="Aperçu agrandi" onClick={() => setZoomImage('')}><button onClick={() => setZoomImage('')} aria-label="Fermer l’aperçu">×</button><img src={zoomImage} alt={`Diapositive ${slide.number} agrandie`} /></div>}
     </div>
   );
 }
 
-function SpeechDocument({ dialogRef, slideEdits, sceneEdits, videoSeconds }) {
+function SpeechDocument({ dialogRef, demoDialogRef, openDemoSpeech, slideEdits, sceneEdits, videoSeconds }) {
   const previewRef = useRef(null);
   const [previewSlide, setPreviewSlide] = useState(null);
 
@@ -654,21 +661,10 @@ function SpeechDocument({ dialogRef, slideEdits, sceneEdits, videoSeconds }) {
                   <div className="speech-document-copy">
                     {narration.trim() && <p>{narration}</p>}
                     {slide.demoAfter && (
-                      <details className="speech-document-demo">
-                        <summary>Démonstration · {formatTime(videoSeconds)} <span>Texte à dire pendant la vidéo</span></summary>
-                        {videoScenes.filter((scene) => !scene.silent).map((scene) => {
-                          const text = sceneEdits[scene.id]?.narration ?? scene.narration;
-                          const cues = parseNarrationCues(text);
-                          return (
-                            <div className="speech-document-clip" key={scene.id}>
-                              <h4>{scene.title.replace(/^\d+\s*·\s*/, '')}</h4>
-                              {cues.length ? cues.map((cue) => (
-                                <p key={cue.start}><time>{formatTime(scene.videoStartSeconds + parseClock(cue.start))}</time>{cue.text}</p>
-                              )) : <p>{text}</p>}
-                            </div>
-                          );
-                        })}
-                      </details>
+                      <button type="button" className="speech-document-demo" onClick={openDemoSpeech} aria-haspopup="dialog">
+                        <span>Démonstration · {formatTime(videoSeconds)}</span>
+                        <small>Ouvrir le discours et les repères de la vidéo</small>
+                      </button>
                     )}
                     {slide.transition.trim() && <p className="speech-document-transition">{slide.transition}</p>}
                   </div>
@@ -685,6 +681,64 @@ function SpeechDocument({ dialogRef, slideEdits, sceneEdits, videoSeconds }) {
       <dialog ref={previewRef} className="speech-slide-preview" aria-label={previewSlide ? `Aperçu de la diapositive ${previewSlide.number}` : 'Aperçu de la diapositive'} onClose={() => setPreviewSlide(null)} onKeyDown={(event) => event.stopPropagation()}>
         <button type="button" className="float-button" onClick={() => previewRef.current.close()} aria-label="Fermer l’aperçu"><Icon name="close" /></button>
         {previewSlide && <img src={slidePreviewSource(previewSlide)} alt={previewSlide.title} />}
+      </dialog>
+      <DemoSpeechDocument dialogRef={demoDialogRef} sceneEdits={sceneEdits} />
+    </>
+  );
+}
+
+function DemoSpeechDocument({ dialogRef, sceneEdits }) {
+  const previewRef = useRef(null);
+  const [preview, setPreview] = useState(null);
+  const thumbnailByScene = {
+    orientation: 'orientation.jpg',
+    depot: 'depot-controles.jpg',
+    evaluation: 'evaluation.jpg',
+  };
+  const openPreview = (scene, source) => {
+    setPreview({ title: scene.title.replace(/^\d+\s*·\s*/, ''), source });
+    previewRef.current.showModal();
+  };
+
+  return (
+    <>
+      <dialog ref={dialogRef} className="speech-document demo-speech-document" aria-label="Discours de démonstration" onKeyDown={(event) => event.stopPropagation()}>
+        <button className="float-button speech-document-close" onClick={() => dialogRef.current.close()} aria-label="Fermer le discours de démonstration"><Icon name="close" /></button>
+        <div className="speech-document-scroll" tabIndex={0} aria-label="Discours de démonstration à lire">
+          <article className="speech-document-paper demo-speech-paper">
+            <header className="demo-speech-heading">
+              <span className="eyebrow">DÉMONSTRATION BEMA</span>
+              <h2>Discours de démonstration</h2>
+              <p>Voix off pour les trois séquences vidéo. Les cartons de transition sont muets.</p>
+            </header>
+            {videoScenes.filter((scene) => !scene.silent).map((scene) => {
+              const text = sceneEdits[scene.id]?.narration ?? scene.narration;
+              const cues = parseNarrationCues(text);
+              const imageName = thumbnailByScene[scene.id];
+              const imageSource = imageName ? `${import.meta.env.BASE_URL}demo-thumbnails/${imageName}` : '';
+              return (
+                <section className="speech-document-section demo-speech-section" key={scene.id} aria-label={scene.title}>
+                  <div className="speech-document-copy">
+                    <h3>{scene.title.replace(/^\d+\s*·\s*/, '')}</h3>
+                    {cues.length ? cues.map((cue) => (
+                      <p className="demo-speech-cue" key={`${scene.id}-${cue.start}`}><time>{cue.start}–{cue.end}</time>{cue.text}</p>
+                    )) : <p>{text}</p>}
+                  </div>
+                  {imageSource && (
+                    <button type="button" className="speech-slide-thumbnail demo-speech-thumbnail" onClick={() => openPreview(scene, imageSource)} aria-haspopup="dialog" aria-label={`Agrandir l’image de la séquence ${scene.title}`}>
+                      <span className="speech-slide-thumbnail-image"><img src={imageSource} alt="" loading="lazy" /></span>
+                      <span className="speech-slide-number">Séquence {String(scene.clip).padStart(2, '0')}</span>
+                    </button>
+                  )}
+                </section>
+              );
+            })}
+          </article>
+        </div>
+      </dialog>
+      <dialog ref={previewRef} className="speech-slide-preview demo-speech-preview" aria-label={preview ? `Aperçu ${preview.title}` : 'Aperçu de la séquence'} onClose={() => setPreview(null)} onKeyDown={(event) => event.stopPropagation()}>
+        <button type="button" className="float-button" onClick={() => previewRef.current.close()} aria-label="Fermer l’aperçu"><Icon name="close" /></button>
+        {preview && <img src={preview.source} alt={preview.title} />}
       </dialog>
     </>
   );
