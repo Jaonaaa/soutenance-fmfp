@@ -28,33 +28,12 @@ function readSavedState() {
     if (saved?.schemaVersion !== 1) {
       return { slides: {}, scenes: {}, activeSlideId: slides[0].id, restored: false };
     }
-    const savedSlides = saved.slides && typeof saved.slides === 'object' ? saved.slides : {};
-    const narrationMigrations = [
-      {
-        slideId: 'slide-reserves-delais',
-        isOutdated: (text) => text.startsWith('Sur 129 dossiers dont les dates sont traçables,')
-          || text.startsWith('Sur 129 dossiers avec des dates traçables,'),
-      },
-      { slideId: 'slide-06', isOutdated: (text) => text.startsWith('Je prends le dossier fictif de BEMA,') },
-      { slideId: 'slide-20', isOutdated: (text) => text.startsWith('J’ai testé le contrôle avec un CV fictif') },
-      { slideId: 'slide-21', isOutdated: (text) => text.includes('Dans la vidéo, regardez comment l’entreprise vérifie sa préparation') },
-      {
-        slideId: 'slide-08',
-        isOutdated: (text) => text.startsWith('J’ai donc retenu trois objectifs')
-          || text.startsWith('Pour y répondre, j’ai retenu trois objectifs'),
-      },
-    ];
-    let restoredSlides = savedSlides;
-    for (const migration of narrationMigrations) {
-      const narration = restoredSlides[migration.slideId]?.narration;
-      const latest = slides.find((slide) => slide.id === migration.slideId)?.narration;
-      if (typeof narration === 'string' && migration.isOutdated(narration) && latest) {
-        restoredSlides = {
-          ...restoredSlides,
-          [migration.slideId]: { ...restoredSlides[migration.slideId], narration: latest },
-        };
-      }
-    }
+    const rawSavedSlides = saved.slides && typeof saved.slides === 'object' ? saved.slides : {};
+    // Les narrations et transitions de slides.json font foi : les copies sauvegardées dans le navigateur sont ignorées.
+    const restoredSlides = Object.fromEntries(Object.entries(rawSavedSlides).map(([id, edit]) => {
+      const { narration: _narration, transition: _transition, ...rest } = edit && typeof edit === 'object' ? edit : {};
+      return [id, rest];
+    }));
     return {
       slides: restoredSlides,
       scenes: saved.videoScenes && typeof saved.videoScenes === 'object' ? saved.videoScenes : {},

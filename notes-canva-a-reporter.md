@@ -1,291 +1,263 @@
 # Soutenance : discours et scénario de démonstration
 
-**Repère de version locale :** le texte ci-dessous documente la version de 29 diapositives. Pour la présentation locale actuelle de 20 diapositives, consulter [le discours court](discours-soutenance-version-courte.md). Les modifications locales ne sont pas synchronisées avec les notes Canva.
+**Version locale :** 19 diapositives, discours validé le 29 novembre 2026. Ce document est le texte de référence reporté dans les notes orateur Canva. **Synchronisation Canva : en retard. La version locale a été modifiée après le 29 novembre 2026 (narration et transitions des diapositives 1 à 10) ; Canva n’a pas encore été mis à jour (voir le suivi en fin de document).**
 
-Version du 28 novembre 2026 · 29 diapositives, discours simplifié pour l’oral. Le cas textile présenté à la diapositive 7 revient dans les exemples et dans la démonstration vidéo de 5 min 38. Les notes orateur Canva doivent être reportées séparément : ce document ne confirme pas leur mise à jour.
+Ces phrases sont des repères, pas un texte à réciter. Garder les faits importants et les précautions, mais parler avec ses propres mots et à son rythme. Les repères orateur ne sont pas à lire. Faire une courte pause sur les diapositives qui ouvrent une partie. Prononcer les lettres F-M-F-P séparément. Sur la diapositive 5, arrondir les durées à l’oral ; les chiffres exacts restent affichés.
 
-Ces phrases sont des repères, pas un texte à réciter. Garder les faits importants et les précautions, mais parler avec ses propres mots et à son rythme. Les repères orateur ne sont pas à lire. Faire une courte pause sur les diapositives qui ouvrent une partie. Les captures des diapositives 17 à 21 préparent la vidéo; elles ne sont pas une deuxième démonstration. Prononcer les lettres F-M-F-P séparément. Sur la diapositive 6, arrondir les durées à l’oral; les chiffres exacts restent affichés.
+La démonstration garde le même cas textile, d’abord côté entreprise puis côté évaluateur, dans une vidéo muette de 5 min 38 commentée en direct. Les pièces sont fictives. Le brouillon n’est pas soumis ; le commentaire évaluateur est enregistré sans envoi et la grille reste vide. Les temps indiqués correspondent à une parole à 125 mots par minute.
 
-La démonstration garde le même cas textile, d’abord côté entreprise puis côté évaluateur. Le montage montre l’orientation, le conseil contextualisé, la correction des retombées, le remplacement du CV et l’audit ; il poursuit avec l’analyse, les comparables et l’appréciation assistée. Les pièces sont fictives. Le brouillon n’est pas soumis ; le commentaire évaluateur est enregistré sans envoi et la grille reste vide.
-
-Sources : [Canva V2](https://www.canva.com/design/DAHZaZtOuqk/01PuTDUUC4YzCQptHQfSJw/edit), [mémoire révisé](https://docs.google.com/document/d/1RErKYxmuakrnbvYlpcl3dBbDCQG5QqD0sEkyAWJItVc/edit).
-
-La diapositive 6 présente le repère historique sur les réserves et les délais. La diapositive 27 décrit le pilote proposé pour mesurer l’apport de l’assistance.
-
-La partie 5 conserve les preuves techniques et les limites essentielles. Les détails chiffrés et les points d’exploitation restent dans les repères orateur pour les questions. Durée indicative de cette partie, hors intercalaire : 1 min 35 s.
+Sources : [mémoire révisé](https://docs.google.com/document/d/1RErKYxmuakrnbvYlpcl3dBbDCQG5QqD0sEkyAWJItVc/edit).
 
 ## 01. Couverture
 
-Durée indicative : 55 s
+Durée indicative : 38 s
 
-Bonjour Messieurs les membres du jury. Je vais vous présenter le fruit du travail que j’ai réalisé durant mon stage au sein du Fonds Malgache de Formation Professionnelle, le FMFP. Mon travail s’intitule : « Conception d’un système intelligent de scoring, de recommandations et d’aide à la décision pour la gestion des financements de la formation professionnelle ». Dans ce projet, j’ai conçu une assistance pour faciliter l’analyse des demandes de financement et le suivi des corrections. Mon objectif était d’aider les équipes dans leur travail, tout en leur laissant la décision finale.
+Bonjour aux membres du jury. Je vais vous présenter le projet que j’ai mené pendant mon stage au Fonds Malgache de Formation Professionnelle, le FMFP. Il s’intitule « Conception d’un système intelligent de scoring, de recommandations et d’aide à la décision pour la gestion des financements de la formation professionnelle ». J’ai conçu une assistance pour faciliter l’analyse des demandes de financement et le suivi des corrections, en laissant la décision finale aux équipes.
 
-Transition : Voici les étapes de la présentation.
+Transition : Voyons le fil de cette présentation.
 
-Repère orateur — ne pas lire : Prononcer lentement le titre complet affiché, puis résumer l’objectif en une phrase.
+Repère orateur — ne pas lire : Saluer le jury, annoncer le stage et le titre du sujet, puis en résumer l’objectif.
 
 ## 02. Le fil de la présentation
 
-Durée indicative : 25 s
+Durée indicative : 19 s
 
-Je vais d’abord présenter le besoin, puis la solution et comment je l’ai construite. Nous verrons ensuite son fonctionnement à travers un cas et une démonstration. Je terminerai par les résultats, les limites et les suites possibles.
+Je partirai du besoin, puis je présenterai la solution et sa construction. Je montrerai ensuite l’assistance en action, avant les preuves, les limites et la suite.
 
-Transition : Commençons par voir qui utilise ce dossier.
+Transition : Je commence par les deux acteurs principaux : l’entreprise et l’équipe du FMFP.
 
-Repère orateur — ne pas lire : Annonce des six parties affichées. Ne pas annoncer une diapositive détaillée sur l’organisme : la page 4 présente les deux utilisateurs.
+Repère orateur — ne pas lire : Annoncer une progression, sans réciter le sommaire.
 
-## 03. Un dossier, deux utilisateurs
+## 03. Une demande de financement, deux besoins
 
-Intercalaire — Un dossier, deux utilisateurs.
+Durée indicative : 17 s
 
-Laisser apparaître le titre de cette partie avant de poursuivre.
+À gauche, l’entreprise, qui doit présenter un projet compréhensible. À droite, l’équipe du FMFP, qui doit comprendre et vérifier le dossier. Un même dossier relie les deux côtés.
 
-## 04. Une demande de financement, deux besoins
+Transition : Ensuite, voyons le parcours d’une demande.
 
-Durée indicative : 40 s
+Repère orateur — ne pas lire : Présenter les utilisateurs avant les technologies.
 
-Le FMFP aide les entreprises à financer la formation de leurs équipes. L’entreprise explique ce qu’elle veut faire et prépare sa demande. Au FMFP, l’équipe vérifie le dossier, puis l’évaluateur donne son avis. Mon projet cherche à faciliter ces deux étapes.
+## 04. Le parcours existe déjà
 
-Transition : Voyons les étapes d’une demande.
+Durée indicative : 20 s
 
-Repère orateur — ne pas lire : L’assistance complète à la préparation côté entreprise reste une perspective ; l’orientation avant dépôt est disponible.
+Le parcours compte six étapes, de la préparation au suivi. Le dossier répartit ses informations entre plusieurs rubriques : besoin, objectifs, modules, budget, pièces. Mon aide s’ajoute dans ce parcours, surtout à l’étape de l’évaluation.
 
-## 05. Le parcours existe déjà
+Transition : Prenons d’abord les données du FMFP sur le traitement des dossiers.
 
-Durée indicative : 45 s
+Repère orateur — ne pas lire : Montrer où intervient l’assistance dans le système existant.
 
-La demande suit plusieurs étapes, depuis sa préparation jusqu’au suivi après la décision. Les informations utiles se trouvent à différents endroits du dossier. Il faut les mettre côte à côte pour bien le comprendre. L’aide doit s’intégrer à la façon de travailler actuelle.
-
-Transition : Les anciens dossiers donnent aussi une idée des délais.
-
-Repère orateur — ne pas lire : L’évaluateur formule une appréciation ; la décision de financement reste dans le circuit officiel. Les six étapes sont un parcours métier, pas six fonctions IA déjà livrées. Si demandé : dix étapes de la soumission au paiement, 26 groupes d’utilisateurs, socle CodeIgniter 3.1.10 avec PHP 7.2 et MySQL 5.7 en production (mémoire, sections 4.1 à 4.3).
-
-## 06. Réserves et délais
-
-Durée indicative : 45 s
-
-Sur 129 dossiers dont les dates sont traçables, le délai moyen est d’environ huit jours pour les 77 dossiers sans commentaire de réserve. Il atteint dix-neuf jours pour les 51 dossiers qui en comptent au moins deux. Ces délais incluent aussi les périodes d’attente. On voit un écart, mais les dossiers seuls ne nous disent pas ce qui l’explique. Et l’effet de l’assistance reste à mesurer, notamment pendant le pilote.
-
-Transition : Prenons un exemple pour rendre cela plus concret.
-
-Repère orateur — ne pas lire : Source : mémoire révisé, section 9.5 et annexe N. 77 dossiers sans commentaire : moyenne 7,95 j; 51 dossiers avec au moins deux commentaires : moyenne 18,81 j. Écart : 10,86 j. Le groupe à un commentaire compte un seul dossier (10,17 j), donc aucune tendance ne peut en être déduite. Le compteur porte sur l’événement « Commentaire réserve » en Résultat / Prévalidation; il ne recense ni toutes les réserves actives ni les cycles complets. Le délai va de la première soumission identifiable à la décision documentée, attentes comprises. L’usage de l’IA n’est pas relié à chaque dossier : aucune causalité ni réduction du délai par l’IA n’est démontrée. L’objectif concerne les réserves évitables; les réserves justifiées restent nécessaires. Les illustrations évoquent les échanges de correction; elles ne représentent pas des cycles reconstitués à partir de ces données. Les badges bleus et orange illustrent l’absence ou la présence de commentaires de réserve; la coche ne signifie ni conformité globale ni décision de financement.
-
-## 07. Une demande de formation textile
-
-Durée indicative : 45 s
-
-Je vais garder le même exemple pour la suite. BEMA, une entreprise textile, veut former ses équipes à la sécurité et à la qualité des finitions. Dans sa demande, elle écrit seulement : « les équipes seront mieux formées ». On va voir comment rendre ce résultat plus clair. L’objectif de réussir neuf contrôles sur dix est prévu pour la démonstration; ce n’est pas un vrai résultat de formation.
-
-Transition : Cet exemple m’amène à la question du projet.
-
-Repère orateur — ne pas lire : Le 9/10 est une cible du scénario, pas un résultat déjà obtenu. Les pièces du dossier sont fictives.
-
-## 08. La réponse au besoin
-
-Intercalaire — La réponse au besoin.
-
-Laisser apparaître le titre de cette partie avant de poursuivre.
-
-## 09. Comment aider les entreprises à préparer des dossiers plus complets et cohérents, tout en facilitant leur analyse ?
-
-Durée indicative : 35 s
-
-Je me suis demandé comment aider les entreprises à mieux préparer leurs demandes et faciliter leur examen. Il faut aider l’entreprise avant le dépôt, puis aider l’équipe à examiner le dossier. Dans les deux cas, les conseils doivent être faciles à comprendre et à vérifier.
-
-Transition : À partir de cette question, j’ai fixé trois objectifs.
-
-Repère orateur — ne pas lire : Expliquer la question avec ses mots; inutile de lire le titre mot à mot.
-
-## 10. Trois objectifs pour le dossier
-
-Durée indicative : 40 s
-
-Le projet a trois objectifs : aider l’entreprise à trouver un programme adapté, examiner les demandes plus facilement et mieux suivre les corrections. Ensemble, ils couvrent plusieurs étapes, du premier choix jusqu’aux corrections.
-
-Transition : Voyons maintenant ce qui est déjà disponible.
-
-Repère orateur — ne pas lire : Les objectifs ne constituent pas des résultats métier déjà démontrés.
-
-## 11. Un périmètre à annoncer clairement
-
-Durée indicative : 45 s
-
-L’orientation avant le dépôt, certains contrôles et le suivi des corrections sont déjà disponibles. L’aide complète à la préparation de la demande reste à développer. La lecture des pièces et la justesse des remarques doivent aussi être vérifiées avec les utilisateurs.
-
-Transition : Restait à décider comment intégrer cette aide à la plateforme.
-
-Repère orateur — ne pas lire : Transition vers la partie « Construire dans l’existant », après l’intercalaire 12. Si demandé : au 2 octobre, fin du stage, le service couvrait le score, l’orientation et le cadrage, le contrôle de CV, les anomalies et la proposition d’évaluation. L’assistant du dossier et son chat, les dossiers comparables et le contrôle de cohérence complètent le périmètre présenté (mémoire, section 10).
-
-## 12. Construire dans l’existant
-
-Intercalaire — Construire dans l’existant.
-
-Laisser apparaître le titre de cette partie avant de poursuivre.
-
-## 13. Pourquoi un service interne ?
+## 05. Réserves et délais
 
 Durée indicative : 30 s
 
-Les règles seules couvrent les contrôles connus. Pour aller plus loin, j’ai comparé l’intégration directe, un service externe et une réécriture. J’ai choisi un service interne pour garder le parcours du FMFP et faire évoluer l’aide séparément. Ce choix demande un contrat d’échange entre les deux composants et une supervision du service.
+Sur 129 dossiers dont les dates sont connues, le délai moyen est d’environ huit jours pour les 77 dossiers sans commentaire de réserve, contre dix-neuf jours pour les 51 dossiers avec au moins deux commentaires de réserve. Dans ces cas, le délai s’allonge avec le temps nécessaire à l’entreprise pour répondre et apporter les corrections demandées. L’assistance vise à repérer les problèmes plus tôt pour limiter les réserves évitables et les allers-retours qu’elles entraînent.
 
-Transition : Pour vérifier que cette architecture convenait, j’ai avancé par étapes.
+Transition : Voyons un exemple concret de cela.
 
-Repère orateur — ne pas lire : Mémoire, section 4.4, tableau 5 ; benchmark en section 3.3.8 et tableau 3. Les règles métier restent utiles dans la solution retenue. Certains traitements du service interne font appel à un fournisseur externe. Si demandé : un SaaS (Submittable, SmartSimple, Fluxx) hébergerait tout le dossier et imposerait de reconstruire les règles du FMFP ; ici, seuls des extraits sélectionnés partent vers le fournisseur, en phase de test, et l’usage en production attend l’autorisation écrite de la direction. Les fonds homologues (FDFP Connect, 3FPT) dématérialisent le dépôt, sans assistance à l’instruction.
+Repère orateur — ne pas lire : Comparer les deux groupes, puis relier les réserves évitables à l’objectif de l’assistance.
 
-## 14. Construire par étapes vérifiables
+## 06. Une demande de formation textile
 
-Durée indicative : 45 s
+Durée indicative : 29 s
 
-J’ai avancé par étapes. J’ai d’abord précisé le besoin et testé les règles sur une première version. Ensuite, j’ai intégré les fonctions aux écrans et aux règles d’accès déjà en place. J’ai vérifié les résultats à chaque étape et échangé avec les équipes. La demande suit toujours le parcours habituel.
+Prenons BEMA, une entreprise textile. Sa demande : former douze agents de production à la sécurité au travail et à la qualité des finitions. Son résultat attendu, c’est que ses équipes seront mieux formées. Mais ce résultat ne peut pas être mesuré, donc il pourrait entraîner une réserve, car on ne peut pas juger si la formation a été réussie. Nous fixons donc une cible : à la fin de la formation, lors de l’examen, au moins neuf contrôles sur dix doivent être correctement appliqués en situation. Suivre la formation ne prouve pas que les agents savent appliquer ces contrôles : c’est l’examen de fin de formation qui vérifie, en situation, si la cible est atteinte.
 
-Transition : La plateforme et le service d’analyse ont chacun leur rôle.
+Transition : À partir de ce besoin, voici la question centrale de ce projet.
 
-Repère orateur — ne pas lire : Les captures et les vérifications complémentaires documentent les fonctions présentées. Ce point sert de repère pour les questions. Planning : 86 jours de charge estimés pour 84 jours ouvrés de stage (8 juin – 2 octobre, hors 26 juin) ; le budget valorise ces 84 jours à 64 000 Ar, soit 5 376 000 Ar.
+Repère orateur — ne pas lire : Présenter le cas comme le fil conducteur des exemples qui suivent.
 
-## 15. Des responsabilités séparées
+## 07. Comment aider les entreprises à préparer des dossiers plus complets et cohérents, tout en facilitant leur analyse ?
 
-Durée indicative : 50 s
+Durée indicative : 21 s
 
-La plateforme gère les accès, les écrans et le suivi. Le service d’analyse vérifie le dossier à partir des données, sans les modifier. L’évaluateur vérifie les résultats et donne son avis. La décision reste dans le circuit habituel. Certains traitements utilisent un modèle externe. Il reste à vérifier comment les informations sont protégées lorsqu’elles sont envoyées.
+Comment aider les entreprises à préparer des dossiers plus complets et cohérents, tout en facilitant leur analyse ? J’y réponds par trois objectifs : mieux orienter avant le dépôt, mieux analyser le dossier et mieux suivre ses corrections.
 
-Transition : Passons à un exemple pour voir ces outils en action.
+Transition : Voyons ce que j’ai pu réaliser pendant le stage, et ce qui reste ouvert.
 
-Repère orateur — ne pas lire : Cette page termine la démarche en exposant un choix d’intégration et prépare la partie 4. Éviter de refaire une seconde présentation de la même architecture après l’intercalaire. Détail si demandé : CodeIgniter 3, Python/FastAPI, contrat JSON versionné et vérification des droits côté plateforme.
+Repère orateur — ne pas lire : Relier la problématique aux deux utilisateurs.
 
-## 16. L’assistance en action
+## 08. Un périmètre à annoncer clairement
 
-Intercalaire — L’assistance en action.
+Durée indicative : 26 s
 
-Laisser apparaître le titre de cette partie avant de poursuivre.
+À gauche, ce qui est intégré : l’orientation, des contrôles et le suivi, avec une assistance surtout côté évaluateur. À droite, ce qui reste à étendre et à valider : la préparation guidée de bout en bout, la lecture des pièces et la pertinence métier.
 
-## 17. Avant le dépôt : trouver une orientation
+Transition : Il me restait à choisir l’architecture.
 
-Durée indicative : 40 s
+Repère orateur — ne pas lire : Assumer la différence entre la vision du projet et le périmètre réalisé.
 
-Avant le dépôt, BEMA décrit son besoin de formation. Le conseiller recommande le guichet Requête individuelle et affiche l’appel RIE39. L’entreprise peut consulter les conditions avant de commencer.
-
-Transition : Ensuite, l’entreprise peut préciser le résultat attendu.
-
-Repère orateur — ne pas lire : Une orientation n’est ni une admission ni une décision de financement.
-
-## 18. Le conseiller IA éclaire le dossier
-
-Durée indicative : 50 s
-
-Le conseiller reprend le critère déjà saisi dans le cahier des charges : appliquer correctement au moins neuf contrôles de sécurité et de qualité sur dix en mise en situation. BEMA s’en sert pour préciser le résultat attendu.
-
-Transition : Voyons comment elle ajoute cette idée à son dossier.
-
-Repère orateur — ne pas lire : Ne pas présenter la cible 9/10 comme un résultat déjà atteint. L’évaluateur vérifie la réponse du chat dans le dossier. Présenter le chat comme un complément de l’assistant du dossier.
-
-## 19. Je vérifie le conseil sur le champ des retombées
-
-Durée indicative : 50 s
-
-Au départ, le résultat attendu était trop général. L’entreprise le précise avec un objectif qu’on peut vérifier : réussir au moins neuf contrôles sur dix pendant un exercice pratique. Cet objectif est prévu pour la démonstration, pas mesuré en situation réelle. L’entreprise reste responsable de ce qu’elle écrit dans sa demande.
-
-Transition : Après le résultat attendu, regardons les pièces.
-
-Repère orateur — ne pas lire : La cible de neuf sur dix est celle du cahier des charges de démonstration ; ne pas la présenter comme un résultat observé.
-
-## 20. Le CV du formateur : quatre points à corriger
-
-Durée indicative : 45 s
-
-Le contrôle trouve quatre différences avec le modèle de CV demandé. Je vérifie les remarques, puis je remplace le fichier incomplet par un CV fictif au bon format. Ce contrôle vérifie la présentation du document. Il ne dit rien sur les compétences du formateur ni sur l’authenticité de sa signature.
-
-Transition : Il reste à vérifier que les autres pièces sont présentes.
-
-Repère orateur — ne pas lire : Le CV présenté est un document fictif de démonstration. Le contrôle signale quatre écarts de canevas : dates obligatoires, sections, mise en page et signature. Ce contrôle de structure ne juge pas la compétence du formateur.
-
-## 21. Vérifier les trois annexes avant l’envoi
-
-Durée indicative : 55 s
-
-Les trois documents demandés sont maintenant présents, et le contrôle affiche « Dossier cohérent ». Cela veut seulement dire que les pièces attendues sont là. Cela ne signifie pas que la demande sera acceptée ou financée. Je garde le dossier en brouillon et je ne l’envoie pas.
-
-Transition : La vidéo continue ce parcours et montre aussi le travail de l’évaluateur.
-
-Repère orateur — ne pas lire : Montrer les trois annexes et le résultat du contrôle final. Le brouillon n’est pas soumis. La vidéo présente ensuite le point de vue évaluateur dans le même scénario ; ne pas laisser entendre que le brouillon vient de lui être transmis.
-
-## 22. Démonstration · du dépôt à l’évaluation
-
-Durée indicative : 5 min 38
-
-Je vais commenter les actions visibles. Côté entreprise, je reprends le guichet RIE39, complète le brouillon et le cahier des charges, demande au conseiller de repérer les risques de réserve, précise les retombées, puis contrôle et remplace le CV. Je vérifie les trois annexes et relance l’audit sans soumettre la demande. Côté évaluateur, j’ouvre l’analyse et les preuves, vérifie la cohérence du module, compare des dossiers, questionne l’assistant, puis relis et reformule l’appréciation. J’enregistre le commentaire sans envoi et laisse la grille vide. Les documents sont fictifs et aucune décision n’est prise. Le texte détaillé, calé sur les timecodes, est dans le [scénario de démonstration](video-demo-script.md).
-
-Transition : Après la vidéo, je vais parler des vérifications réalisées.
-
-Repère orateur — ne pas lire : Le montage des trois prises et des deux transitions dure 5 min 38. Les pièces sont fictives ; la demande entreprise reste non soumise. Le commentaire évaluateur est enregistré sans envoi, la grille reste vide et aucune décision n’est prise.
-
-## 23. Preuves et limites
-
-Intercalaire — Preuves et limites.
-
-Laisser apparaître le titre de cette partie avant de poursuivre.
-
-## 24. Vérifications réalisées
-
-Durée indicative : 25 s
-
-J’ai vérifié le logiciel avec 1 349 tests réussis, et utilisé 150 dossiers passés pour ajuster les contrôles. Ce sont des vérifications techniques. Elles ne disent pas encore si les remarques sont justes ni si les équipes gagnent du temps.
-
-Transition : Ces vérifications ne suffisent pas à prouver que toutes les aides sont fiables.
-
-Repère orateur — ne pas lire : Relevé des tests locaux : 1 349 tests réussis, 2 ignorés, 86,89 % de couverture. Sur les 150 dossiers de l’essai à blanc, le nombre de dossiers signalés passe de 143 à 88 après réglage. La justesse reste à mesurer. Mémoire, sections 9.3 et 9.4 et annexe D.
-
-## 25. Ce que les essais ne prouvent pas encore
-
-Durée indicative : 55 s
-
-Le test du modèle prédictif montre une limite : parmi 100 dossiers réellement rejetés, il n’en repère que 5 à 8. Il ne faut donc pas s’y fier pour détecter les rejets. Les autres aides doivent aussi être vérifiées pour leur justesse, le temps qu’elles demandent et la protection des données.
-
-Transition : La prochaine étape est donc de mesurer les aides directement dans le travail quotidien.
-
-Repère orateur — ne pas lire : Le dénominateur du rappel est le nombre de rejets réels, pas tous les dossiers. Test temporel : apprentissage sur 261 dossiers anciens, test sur les 1 374 suivants ; le jeu total de 1 635 dossiers n’est pas l’effectif d’apprentissage de ce test. Les validations directes et avec réserves sont regroupées. Les droits d’accès, la lecture seule, la trace des appels et le parcours manuel existent ; ils ne garantissent ni la pertinence des réponses ni la confidentialité de tous les appels externes. Si demandé : reprise après retour arrière, charge et supervision restent à valider. Références : mémoire, sections 9.2 et 8.6.
-
-## 26. Mesurer et poursuivre
-
-Intercalaire — Mesurer et poursuivre.
-
-Laisser apparaître le titre de cette partie avant de poursuivre.
-
-## 27. Mesurer le progrès sur le travail réel
-
-Durée indicative : 50 s
-
-Pour savoir si l’assistance apporte un bénéfice, je propose un pilote : comparer des dossiers similaires, préparés avec et sans aide. Une grille commune permettra de vérifier la complétude et la justesse des remarques. On mesurera aussi les corrections et le temps de travail actif. Ce pilote reste à mener.
-
-Transition : Les résultats aideront à choisir les prochaines améliorations.
-
-Repère orateur — ne pas lire : Pilote proposé, non réalisé. Comparer des dossiers de difficulté et de guichet similaires, répartis entre plusieurs évaluateurs, avec et sans assistance. Une grille commune reliera les constats aux pièces et aux règles. Un identifiant pseudonymisé reliera les fonctions présentées et utilisées aux étapes et corrections. Mesurer le temps actif séparément des attentes et analyser les résultats par fonction. Une baisse brute des réserves ne suffit pas : distinguer les réserves évitables des réserves justifiées et vérifier que les problèmes importants restent détectés. Références : mémoire, section 9.5, tableau 14 et annexe N.
-
-## 28. Bilan des livrables et prochaines étapes
+## 09. Pourquoi un service interne ?
 
 Durée indicative : 30 s
 
-L’historique, la messagerie et le tableau de bord sont en production. Le score, les assistants, les dossiers comparables, le contrôle du CV et les alertes sont en préproduction, c’est-à-dire en test sur le serveur du FMFP. Ma priorité est de valider les aides avec les utilisateurs, puis d’étendre la préparation et la lecture des pièces.
+Au départ, je me suis appuyé sur des règles seules : des vérifications fixes, comme la présence d’un CV ou le droit de tirage. Elles sont faciles à vérifier, mais elles ne lisent pas le contenu des pièces. Pour aller plus loin, j’ai comparé trois façons d’ajouter une aide. D’abord, l’intégration directe dans la plateforme : elle ajouterait l’assistance au code existant, mais elle rendrait l’ensemble difficile à faire évoluer. Ensuite, un service externe, qui hébergerait le dossier chez un tiers, ce qui poserait des questions de données et de coûts. Enfin, la réécriture complète, qui serait longue et risquée. J’ai donc retenu une autre voie : un service interne, séparé de la plateforme. Il garde le parcours officiel du FMFP inchangé, les règles métier restent utiles, et l’assistance est beaucoup plus facile à faire évoluer.
 
-Transition : Pour finir, je résume ce que le stage a apporté.
+Transition : Ce choix posé, j’ai organisé le travail par étapes.
 
-Repère orateur — ne pas lire : Mémoire, tableau 15. Les pourcentages d’avancement par livrable ne sont pas documentés. Le statut décrit la mise en service et la validation disponible.
+Repère orateur — ne pas lire : Montrer le service interne, puis désigner les options à droite de la diapositive.
 
-## 29. L’apport du stage
+## 10. Mon travail, du besoin à la solution
 
-Durée indicative : 45 s
+Durée indicative : 31 s
 
-Pendant ce stage, je suis parti d’un besoin des équipes et j’ai ajouté de nouvelles aides à la plateforme. Je les ai testées, de l’orientation à l’évaluation, à partir de données issues de dossiers de financement réels. Ces essais m’ont permis d’en vérifier l’utilité sur les cas évalués. L’évaluateur garde la responsabilité de son avis, et la décision suit le parcours officiel. Il reste à mesurer plus largement leur effet sur la qualité des dossiers et le temps de travail. Merci aux équipes et à mes tuteurs pour leur aide.
+Cinq étapes : cadrer, éprouver, intégrer, tester, déployer, par itérations courtes avec un backlog Trello et des revues avec mon tuteur. Au cadrage, j’estimais la charge à 86 jours de travail, pour un stage de 84 jours ouvrés. Je n’ai pas mesuré précisément le temps réellement passé sur chaque étape.
 
-Transition : Merci pour votre attention. Je répondrai à vos questions.
+Transition : Voyons comment la plateforme et le service se partagent le travail.
 
-Repère orateur — ne pas lire : Marquer une pause après le message affiché. Ne pas terminer en affirmant un gain de temps non mesuré.
+Repère orateur — ne pas lire : Avancer par étapes et vérifier avant de poursuivre.
+
+## 11. Des responsabilités séparées
+
+Durée indicative : 29 s
+
+À gauche, la plateforme garde l’accès et le parcours officiel : écrans, droits, grille, suivi. À droite, le service analytique apporte contrôles et assistance, à partir des données du dossier en lecture seule.
+Transition : Reprenons le cas de BEMA pour voir concrètement cette aide dans le parcours.
+
+Repère orateur — ne pas lire : Montrer la séparation entre la plateforme et le service analytique.
+
+## 12. Avant le dépôt : trouver une orientation
+
+Durée indicative : 24 s
+
+BEMA décrit son besoin dans le conseiller de guichet. Le conseiller écarte les dispositifs incompatibles, puis explique sa proposition : les requêtes individuelles et un appel à projets ouvert. Il oriente, sans promettre ni éligibilité ni financement.
+
+Transition : Passons maintenant à l’aide qui intervient directement dans le dossier.
+
+Repère orateur — ne pas lire : Parler d’orientation, sans promettre l’éligibilité ni le financement.
+
+## 13. Le conseiller IA éclaire le dossier
+
+Durée indicative : 23 s
+
+BEMA peut solliciter le conseiller IA pour un conseil sur son dossier. Il répond à partir des informations saisies dans le brouillon : il relie le résultat attendu au cahier des charges et propose une cible mesurable, neuf contrôles sur dix lors d’un examen en fin de formation. À BEMA de vérifier cette proposition.
+
+Transition : Passons aux pièces du dossier.
+
+Repère orateur — ne pas lire : Le chat répond à partir des informations saisies dans le brouillon.
+
+## 14. Le CV du formateur : quatre points à corriger
+
+Durée indicative : 22 s
+
+Dans le dossier, le CV du formateur est incomplet. Le contrôle signale quatre points à corriger : dates, sections, mise en page et signature. Il vérifie la structure du document, pas les compétences du formateur. Tant que ces points ne sont pas corrigés, l’envoi du dossier reste bloqué.
+
+Transition : Vérifions maintenant l’ensemble des annexes.
+
+Repère orateur — ne pas lire : Montrer les quatre constats de structure, sans les confondre avec une évaluation des compétences.
+
+## 15. Vérifier les trois annexes avant l’envoi
+
+Durée indicative : 20 s
+
+Dans le dossier de BEMA, les trois annexes sont présentes : plan annuel, lettre de financement et CV devenu conforme. Le contrôle final indique « Dossier cohérent », mais ce n’est pas une décision : la demande reste en brouillon avant la soumission finale. Passons maintenant à la démonstration. Nous allons d’abord voir le point de vue de l’entreprise sur ce même cas, puis celui de l’évaluateur.
+
+Transition : Après cette démonstration, voyons ce que les essais ne prouvent pas encore.
+
+Repère orateur — ne pas lire : Le statut « Dossier cohérent » décrit le contrôle de complétude, pas une décision de financement.
+
+### Démonstration vidéo (5 min 38)
+
+Lancer la vidéo (5 min 38 ; couverture de 0 à 1 s). Les repères sont relatifs à chaque séquence.
+
+01 · Orientation
+
+00:00–00:07 — L’entreprise textile BEMA veut former douze agents de production à la sécurité au travail et à la qualité des finitions.
+00:07–00:14 — Elle utilise le conseiller de guichet, décrit son besoin et indique son budget.
+00:14–00:22 — Le conseiller recommande ensuite le guichet des requêtes individuelles, et présente l’appel ouvert.
+00:22–00:29 — Elle consulte ensuite les conditions de ce guichet, car chaque guichet a les siennes : cotisations à jour et droit de tirage suffisant, c’est-à-dire le montant qu’elle peut mobiliser.
+
+[Transition · Préparer la demande · silence]
+
+02 · Dépôt et contrôles
+
+00:00–00:14 — BEMA choisit l’appel que le conseiller a recommandé. L’entreprise crée sa demande, donne un intitulé au projet et commence à remplir les rubriques.
+00:14–00:27 — Elle indique d’abord les dates prévues de la formation, puis justifie son besoin. Dans les retombées attendues, elle écrit que les équipes seront mieux formées.
+00:27–00:43 — BEMA choisit une formation en présentiel pour douze personnes. Dans le cahier des charges, elle décrit le module et fixe la cible de l’examen : au moins neuf contrôles sur dix correctement appliqués en situation.
+00:43–00:57 — Elle répartit les participants, puis complète le budget : le coût de la formation, les frais pédagogiques, et la part de l’entreprise et celle du FMFP. Puis les annexes.
+00:57–01:03 — Avant de continuer, BEMA demande au conseiller IA de relire son dossier.
+01:03–01:12 — Le conseiller IA juge trop vague le résultat attendu de la rubrique « Retombées attendues » ; il rappelle la cible de neuf sur dix et signale le CV manquant.
+01:12–01:25 — BEMA remplace le texte vague par cette cible dans « Retombées attendues ». La demande et le cahier des charges décrivent maintenant le même résultat, mesurable.
+01:25–01:32 — Elle relance la vérification : le CV manquant empêche toujours l’envoi du dossier.
+01:32–01:39 — L’entreprise ajoute un premier CV : le contrôle le marque aussitôt « à corriger ».
+01:39–01:47 — La vérification signale quatre points à corriger, dont les dates et la signature.
+01:47–02:02 — Les pièces étaient présentes, mais pas conformes. BEMA remplace donc le CV par une version qui suit le modèle demandé ; le contrôle porte sur la structure du document.
+02:02–02:10 — Elle relance une dernière vérification : « Dossier cohérent ». C’est une indication sur l’ensemble du dossier, pas une décision finale. Ensuite, BEMA peut attendre un peu ou envoyer son dossier à l’équipe du FMFP. Dans cette démonstration, rien n’est envoyé.
+
+[Transition · Place à l’évaluation · silence]
+
+03 · Évaluation assistée
+
+00:00–00:15 — Côté FMFP, l’évaluateur ouvre un dossier de test qui reprend le cas de BEMA, puis l’espace d’aide à l’évaluation, qui regroupe cinq outils pour préparer son avis.
+00:15–00:35 — Le score indicatif donne un premier repère, en trois valeurs. 100 est la probabilité du modèle, arrondie. 89 applique ensuite les règles du FMFP : quelques remarques font baisser le score, sans l’éliminer. 29 sur 50 est l’avis de la grille : l’assistant d’évaluation ne peut pas encore tout noter, car certaines informations ne lui sont pas accessibles. Ce n’est pas un dossier mauvais : il manque des données, qui demandent une intervention humaine ou une recherche externe. Aucune de ces valeurs n’est la décision.
+00:35–00:46 — Un critère est marqué « À compléter » : celui du plan annuel de formation. L’évaluateur ouvre le détail pour comprendre pourquoi.
+00:46–01:02 — Il lit le plan et la lettre ; une preuve partielle doit être confirmée par l’évaluateur. Plus bas, chaque critère est relié à ses sources, et la grille reste vide.
+01:02–01:12 — Il passe ensuite au contrôle de cohérence. Dans ce cas, l’outil ne signale aucun écart net entre la formation et son module.
+01:12–01:22 — Il ouvre le module : poste visé, objectifs, compétences, puis participants et cible de neuf contrôles sur dix.
+01:22–01:37 — Il consulte ensuite les dossiers comparables, déjà décidés. L’outil explique le rapprochement, par exemple une finalité de formation proche, sans en faire une preuve de qualité.
+01:37–01:50 — Dans le calendrier prévu, il compare la durée : seize heures pour ce dossier, cent quarante pour le précédent. Le pourcentage de similarité mesure la ressemblance des textes, pas la qualité du dossier.
+01:50–02:02 — Il demande à l’assistant d’évaluation ce qui étaye la pertinence et quoi vérifier. L’assistant d’évaluation répond à partir de la grille, avec les points à surveiller.
+02:02–02:10 — Il ouvre la proposition d’appréciation. L’appréciation est le commentaire de l’évaluateur sur son jugement du dossier. L’outil peut la générer automatiquement par IA, mais l’évaluateur doit toujours relire et vérifier ce qui est correct. Ici, on voit les critères qu’une appréciation doit couvrir, en commençant par la pertinence.
+02:10–02:29 — Dans la rubrique « Pertinence », il demande une reformulation en deux phrases, centrée sur la sécurité et les finitions, sans chiffre absent du dossier. L’outil propose un texte modifiable, que l’évaluateur vérifie avant de l’appliquer.
+02:29–02:42 — Après relecture, il applique la proposition à la rubrique, puis l’insère comme appréciation, qu’il peut encore modifier. Il garde la main sur le texte.
+02:42–02:54 — Il enregistre son commentaire en brouillon. La grille reste vide : l’outil a aidé à préparer l’avis, mais la décision suit le circuit habituel. Cette démonstration montre le parcours ; elle ne juge pas la qualité du dossier.
+
+Après la vidéo : Après cette démonstration, voyons ce que les essais ne prouvent pas encore.
+
+## 16. Ce que les essais ne prouvent pas encore
+
+Durée indicative : 29 s
+
+Le modèle prédictif a une limite. Sur 100 rejets réels, il en retrouve environ 40 au test classique, mais seulement 5 à 8 sur des dossiers plus récents. Il ne faut donc pas s’y fier pour détecter les rejets aujourd’hui. L’utilité des autres aides pour les équipes reste à mesurer lors des tests.
+
+Transition : Il reste maintenant à mesurer leur effet sur le travail réel des équipes.
+
+Repère orateur — ne pas lire : Les 5 à 8 sur 100 sont les rejets retrouvés par le modèle, parmi les dossiers réellement rejetés.
+
+## 17. Comment mesurer l’apport de l’assistance ?
+
+Durée indicative : 28 s
+
+Je propose un pilote : comparer des dossiers similaires, avec et sans assistance. On suivrait trois choses : la qualité du dépôt, la qualité de l’aide et l’effort de traitement, c’est-à-dire le temps de travail réel de l’équipe, sans compter les jours d’attente. Ce pilote reste à mener, puis à suivre.
+
+Transition : Ce pilote servira ensuite à décider ce qu’il faut améliorer, puis ce qu’il faut déployer.
+
+Repère orateur — ne pas lire : Le pilote est une proposition à réaliser, pas un résultat déjà obtenu.
+
+## 18. Bilan des livrables et prochaines étapes
+
+Durée indicative : 31 s
+
+En production, nous avons déjà l’historique, la messagerie et le tableau de bord. En préproduction, c’est-à-dire en test sur le serveur du FMFP : le score, les assistants et les dossiers comparables. Pour le contrôle du CV et les alertes, l’activation reste à confirmer. Je commencerais par valider ces aides avec les équipes, puis j’approfondirais l’aide au dépôt.
+
+Transition : Je peux maintenant résumer l’apport du stage.
+
+Repère orateur — ne pas lire : Distinguer état de mise en service et validation métier.
+
+## 19. L’apport du stage
+
+Durée indicative : 32 s
+
+J’ai conçu, intégré et testé ces aides, de l’orientation à l’évaluation, à partir de données de dossiers réels. Les essais confirment leur fonctionnement technique ; il reste à mesurer leur effet sur la qualité des dossiers et le temps de travail. J’ai aussi appris à les intégrer dans des parcours déjà utilisés. Je retiens une idée simple : l’IA éclaire le dossier, l’humain garde la décision. Merci pour votre attention.
+
+Repère orateur — ne pas lire : Terminer sur la contribution et sa limite, puis laisser le jury parler.
 
 ## Scénario de démonstration actuel
 
-Le montage complet dure **5 min 38** et réunit trois prises avec deux cartons de transition muets. Le MP4 est disponible dans `video/out/1&2&3.mp4` et dans le tiroir « Chronologie vidéo » de l’application locale de préparation. Le lecteur permet de vérifier le montage par séquence ; les textes de voix off, leurs repères temporels et les durées du montage sont éditables.
+Le montage complet dure **5 min 38** et réunit trois prises avec deux cartons de transition muets, précédées d’une couverture de 0 à 1 s (`exports/final/Demo_FMFP_v2.mp4`).
 
 - **Clip 1 · Orientation** : présenter le besoin textile, la proposition RIE39 et ses conditions. Une orientation ne vaut pas décision de financement.
-- **Clip 2 · Dépôt et contrôles** : suivre le même brouillon, lire la réponse contextualisée du conseiller, préciser la cible, contrôler le CV volontairement incomplet, le remplacer par le CV fictif conforme et finir sur les trois annexes avec « Dossier cohérent ». Ne pas soumettre.
+- **Clip 2 · Dépôt et contrôles** : suivre le même brouillon, lire la réponse contextualisée du conseiller, préciser la cible, contrôler le CV volontairement incomplet, le remplacer par le CV fictif conforme et finir sur « Dossier cohérent ». Ne pas soumettre.
 - **Clip 3 · Évaluation assistée** : montrer les sources de l’analyse, le contrôle de cohérence, les dossiers comparables, le chat et la reformulation de l’appréciation. Enregistrer le commentaire sans l’envoyer ; laisser la grille vide et ne prendre aucune décision.
 
-Le texte de voix off calé sur les plans et les timecodes se trouve dans [`video-demo-script.md`](video-demo-script.md). Les règles de capture et le détail des scripts sont dans [`video/README.md`](video/README.md). Les pièces sont fictives ; le critère 9/10 est une cible du scénario, pas un résultat observé.
+Le texte de voix off calé sur les plans et les timecodes se trouve dans [`video-demo-script.md`](video-demo-script.md). Les règles de capture sont dans [`video/README.md`](video/README.md). Le critère 9/10 est une cible du scénario, pas un résultat de formation observé.
+
+## Suivi de synchronisation Canva — 29 novembre 2026
+
+- Présentation : « Soutenance Master.pptx » (`DAHbqu-TMDU`, 20 pages). La copie `DAHZmyx9m8I`, citée dans l’ancien `AGENTS.md`, n’existe plus.
+- **Enregistré et relu le 29 novembre :** notes des pages 1 à 15 et 17 à 20. **Depuis, la version locale a changé pour les diapositives 1 à 10 : Canva ne reflète plus ces textes.** Les pages Canva 17 à 20 correspondent aux diapositives locales 16 à 19. La note de la page 5 garde la narration d’origine avec la nouvelle transition.
+- **À faire à la main :** la page Canva 16 « Vérifications réalisées » est retirée du discours local, mais l’outil Canva ne sait pas supprimer une page. Elle garde son ancien texte ; la supprimer dans Canva, puis les numéros correspondront à ceux de la version locale.
+- **Titre du jury :** la version locale et le mémoire donnent « Dr. » pour M. Mopolo ; Canva affiche encore « Pr » et devra être aligné à la prochaine synchronisation.
+- **Visuel de la diapositive 10 :** `public/img/revision-retour-10.svg` est une image figée qui dit encore « réalisation plus longue » et « écart non quantifié ». Elle doit être régénérée à partir de sa source ; le texte local a été corrigé.
+- Seules les notes du présentateur ont été modifiées ; les pages elles-mêmes (visuels, numéros imprimés 15/20, 17/20…) n’ont pas été touchées.
