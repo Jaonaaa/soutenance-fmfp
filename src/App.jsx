@@ -161,6 +161,7 @@ function Icon({ name }) {
     repeat: <><path d="M20 8a8 8 0 0 0-14-2L3 9m0-5v5h5" /><path d="M4 16a8 8 0 0 0 14 2l3-3m0 5v-5h-5" /></>,
     pause: <><path d="M8 5h3v14H8zM15 5h3v14h-3z" fill="currentColor" stroke="none" /></>,
     back: <><path d="M11 5 4 12l7 7" /><path d="M20 5 13 12l7 7" /></>,
+    help: <><circle cx="12" cy="12" r="9" /><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2 1-1.2 1.9" /><path d="M12 16.8h.01" /></>,
     fullscreen: <><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5" /></>,
   };
   return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{paths[name]}</svg>;
@@ -393,6 +394,7 @@ function App() {
           <button className="rehearsal-launch" onClick={() => { setRehearsal(true); setRehearsalPlaying(false); openDrawer('narration'); }}><Icon name="repeat" /><span>Répéter</span></button>
           <button className="speech-document-launch" onClick={openSpeechDocument} aria-haspopup="dialog" aria-label="Lire le discours complet" title="Lire le discours complet"><Icon name="note" /><span>Discours complet</span></button>
           <button className="speech-document-launch demo-document-launch" onClick={openDemoSpeech} aria-haspopup="dialog" aria-label="Lire le discours de démonstration" title="Lire le discours de démonstration"><Icon name="play" /><span>Discours démo</span></button>
+          <a className="speech-document-launch qa-launch" href="#/questions" aria-label="Ouvrir les questions du jury et les réponses conseillées" title="Questions du jury et réponses conseillées"><Icon name="help" /><span>Questions du jury</span></a>
           <div className="view-switch" role="group" aria-label="Affichage des diapositives">
             {!compact && <button className={viewMode === 'compare' ? 'active' : ''} onClick={() => setViewMode('compare')} aria-pressed={viewMode === 'compare'} aria-label="Comparer les deux rendus" title="Comparer les deux rendus"><Icon name="compare" /><span>Comparer</span></button>}
             <button className={viewMode === 'maquette' ? 'active' : ''} onClick={() => setViewMode('maquette')} aria-pressed={viewMode === 'maquette'} aria-label="Afficher la maquette" title="Afficher la maquette"><Icon name="pen" /><span>Maquette</span></button>

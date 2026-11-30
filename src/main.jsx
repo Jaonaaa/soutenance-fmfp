@@ -1,12 +1,29 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
+import QA from './QA.jsx';
 import './legacy-slides.css';
 import './styles.css';
+import './qa.css';
+
+const QA_HASH = '#/questions';
+
+function Root() {
+  const [page, setPage] = useState(() => (window.location.hash === QA_HASH ? 'qa' : 'deck'));
+  useEffect(() => {
+    const sync = () => {
+      setPage(window.location.hash === QA_HASH ? 'qa' : 'deck');
+      if (window.location.hash === QA_HASH) window.scrollTo(0, 0);
+    };
+    window.addEventListener('hashchange', sync);
+    return () => window.removeEventListener('hashchange', sync);
+  }, []);
+  return page === 'qa' ? <QA /> : <App />;
+}
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <App />
+    <Root />
   </React.StrictMode>,
 );
 
