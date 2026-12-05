@@ -5,7 +5,7 @@ import timeline from './data/video-timeline.json';
 import { customSlideImagePath, slideImagePath } from './deck-assets.mjs';
 
 const demoVideoUrl = import.meta.env.DEV
-  ? `${import.meta.env.BASE_URL}video/out/1&2&3.mp4`
+  ? `${import.meta.env.BASE_URL}exports/final/Demo_FMFP_v6_transitions.mp4`
   : null;
 
 const STORAGE_KEY = 'soutenance-fmfp-preparation-v1';

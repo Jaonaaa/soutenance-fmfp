@@ -2,9 +2,11 @@ import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
 import QA from './QA.jsx';
+import Timer from './Timer.jsx';
 import './legacy-slides.css';
 import './styles.css';
 import './qa.css';
+import './timer.css';
 
 const QA_HASH = '#/questions';
 
@@ -18,7 +20,7 @@ function Root() {
     window.addEventListener('hashchange', sync);
     return () => window.removeEventListener('hashchange', sync);
   }, []);
-  return page === 'qa' ? <QA /> : <App />;
+  return <>{page === 'qa' ? <QA /> : <App />}<Timer /></>;
 }
 
 createRoot(document.getElementById('root')).render(

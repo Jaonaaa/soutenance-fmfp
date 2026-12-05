@@ -4,7 +4,7 @@
 
 Ces phrases sont des repères, pas un texte à réciter. Garder les faits importants et les précautions, mais parler avec ses propres mots et à son rythme. Les repères orateur ne sont pas à lire. Faire une courte pause sur les diapositives qui ouvrent une partie. Prononcer les lettres F-M-F-P séparément. Sur la diapositive 5, arrondir les durées à l’oral ; les chiffres exacts restent affichés.
 
-La démonstration garde le même cas textile, d’abord côté entreprise puis côté évaluateur, dans une vidéo muette de 5 min 38 commentée en direct. Les pièces sont fictives. Le brouillon n’est pas soumis ; le commentaire évaluateur est enregistré sans envoi et la grille reste vide. Les temps indiqués correspondent à une parole à 125 mots par minute.
+La démonstration garde le même cas textile, d’abord côté entreprise puis côté évaluateur, dans une vidéo muette de 5 min 45 commentée en direct. Les pièces sont fictives. Le brouillon n’est pas soumis ; le commentaire évaluateur est enregistré sans envoi et la grille reste vide. Les temps indiqués correspondent à une parole à 125 mots par minute.
 
 Sources : [mémoire révisé](https://docs.google.com/document/d/1RErKYxmuakrnbvYlpcl3dBbDCQG5QqD0sEkyAWJItVc/edit).
 
@@ -157,9 +157,9 @@ Transition : Après cette démonstration, voyons ce que les essais ne prouvent p
 
 Repère orateur — ne pas lire : Le statut « Dossier cohérent » décrit le contrôle de complétude, pas une décision de financement.
 
-### Démonstration vidéo (5 min 38)
+### Démonstration vidéo (5 min 45)
 
-Lancer la vidéo (5 min 38 ; couverture de 0 à 1 s). Les repères sont relatifs à chaque séquence.
+Lancer la vidéo (5 min 45 ; couverture de 0 à 1 s). Les repères sont relatifs à chaque séquence.
 
 01 · Orientation
 
@@ -245,7 +245,7 @@ Repère orateur — ne pas lire : Terminer sur la contribution et sa limite, pui
 
 ## Scénario de démonstration actuel
 
-Le montage complet dure **5 min 38** et réunit trois prises avec deux cartons de transition muets, précédées d’une couverture de 0 à 1 s (`exports/final/Demo_FMFP_v2.mp4`).
+Le montage complet dure **5 min 45** et réunit trois prises avec deux cartons de transition muets, précédées d’une couverture de 0 à 1 s (`exports/final/Demo_FMFP_v6_transitions.mp4`).
 
 - **Clip 1 · Orientation** : présenter le besoin textile, la proposition RIE39 et ses conditions. Une orientation ne vaut pas décision de financement.
 - **Clip 2 · Dépôt et contrôles** : suivre le même brouillon, lire la réponse contextualisée du conseiller, préciser la cible, contrôler le CV volontairement incomplet, le remplacer par le CV fictif conforme et finir sur « Dossier cohérent ». Ne pas soumettre.

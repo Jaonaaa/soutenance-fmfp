@@ -1,0 +1,8 @@
+.chrono { position: fixed; z-index: 2147483000; top: 50%; right: 16px; display: inline-flex; align-items: center; gap: 4px; padding: 4px 4px 4px 14px; border: 1px solid #d4dce8; border-radius: 999px; background: rgba(255,255,255,.97); box-shadow: 0 4px 16px rgba(36,52,77,.14); color: var(--app-ink, #242424); cursor: grab; touch-action: none; user-select: none; }
+.chrono-time { min-width: 4ch; margin-right: 6px; font: 600 17px system-ui, sans-serif; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.chrono[data-running="false"] .chrono-time { color: var(--app-muted, #687384); }
+.chrono button { display: grid; width: 32px; height: 32px; padding: 0; place-items: center; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.chrono button:hover:not(:disabled) { background: #eef2f8; color: var(--app-blue, #2d5aa6); }
+.chrono button:disabled { opacity: .3; cursor: default; }
+.chrono button svg { width: 16px; height: 16px; }
+@media (max-width: 700px) { .chrono { top: auto; bottom: 74px; right: 10px; } }

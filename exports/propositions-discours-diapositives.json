@@ -1,0 +1,135 @@
+[
+  {
+    "number": 1,
+    "id": "slide-01",
+    "narration": "Bonjour aux membres du jury. Je vais vous présenter le projet mené pendant mon stage au Fonds Malgache de Formation Professionnelle, le FMFP. Il s’intitule « Conception d’un système intelligent de scoring, de recommandations et d’aide à la décision pour la gestion des financements de la formation professionnelle ». J’ai conçu une assistance pour faciliter l’analyse des demandes de financement et le suivi des corrections, en laissant la décision finale aux équipes.",
+    "transition": "Voici le fil de ma présentation.",
+    "durationSeconds": 38
+  },
+  {
+    "number": 2,
+    "id": "slide-02",
+    "narration": "Je pars du besoin, puis je présente la solution et sa construction. Je montre ensuite l’assistance en action, avant les preuves, les limites et la suite.",
+    "transition": "Je commence par les deux acteurs : l’entreprise et le FMFP.",
+    "durationSeconds": 19
+  },
+  {
+    "number": 3,
+    "id": "slide-04",
+    "narration": "À gauche, l’entreprise doit présenter un projet compréhensible. À droite, l’équipe du FMFP doit comprendre et vérifier le dossier. Un même dossier relie les deux côtés.",
+    "transition": "Voyons le parcours d’une demande.",
+    "durationSeconds": 17
+  },
+  {
+    "number": 4,
+    "id": "slide-05",
+    "narration": "Le parcours compte six étapes, de la préparation au suivi. Le dossier répartit ses informations entre plusieurs rubriques : besoin, objectifs, modules, budget, pièces. Mon aide s’ajoute dans ce parcours, surtout à l’étape d’évaluation.",
+    "transition": "Voyons d’abord les délais observés.",
+    "durationSeconds": 20
+  },
+  {
+    "number": 5,
+    "id": "slide-reserves-delais",
+    "narration": "Sur 129 dossiers, le délai moyen est de 7,95 jours sans commentaire de réserve, et de 18,81 jours avec deux commentaires ou plus : près de onze jours d’écart. Ce sont des moyennes qui incluent les attentes ; elles ne prouvent pas que les réserves en sont la cause. L’assistance vise à limiter les réserves évitables.",
+    "transition": "Voyons un cas concret.",
+    "durationSeconds": 31
+  },
+  {
+    "number": 6,
+    "id": "slide-06",
+    "narration": "Prenons BEMA, une entreprise textile : douze agents à former à la sécurité et à la qualité des finitions. Son résultat attendu, « les équipes seront mieux formées », est trop vague pour être mesuré. On fixe donc une cible : au moins neuf contrôles sur dix correctement appliqués en situation.",
+    "transition": "À partir de ce besoin, voici la question centrale.",
+    "durationSeconds": 29
+  },
+  {
+    "number": 7,
+    "id": "slide-08",
+    "narration": "La question : comment aider les entreprises à préparer des dossiers plus complets et cohérents, tout en facilitant leur analyse ? J’y réponds par trois objectifs : mieux orienter, mieux analyser, mieux suivre.",
+    "transition": "Voyons ce que j’ai pu réaliser pendant le stage.",
+    "durationSeconds": 21
+  },
+  {
+    "number": 8,
+    "id": "slide-10",
+    "narration": "À gauche, ce qui est intégré : l’orientation, des contrôles et le suivi, avec une assistance surtout côté évaluateur. À droite, ce qui reste à étendre et à valider : la préparation guidée de bout en bout, la lecture des pièces et la pertinence métier.",
+    "transition": "Il me restait à choisir l’architecture.",
+    "durationSeconds": 26
+  },
+  {
+    "number": 9,
+    "id": "slide-12",
+    "narration": "J’ai pris les règles seules comme base : faciles à vérifier, mais limitées. J’ai comparé l’intégration directe, au couplage fort, le service externe, qui pose des questions de données et de coût, et la réécriture complète, longue et risquée. J’ai retenu un service interne, qui préserve le parcours du FMFP.",
+    "transition": "Ce choix posé, j’ai organisé le travail par étapes.",
+    "durationSeconds": 30
+  },
+  {
+    "number": 10,
+    "id": "slide-13",
+    "narration": "Cinq étapes : cadrer, éprouver, intégrer, tester, déployer, par itérations courtes avec un backlog Trello et des revues avec mon tuteur. Le cadrage estimait 86 jours pour 84 jours ouvrés ; la réalisation a été plus longue, sans mesure précise. Deux risques restent ouverts : la confidentialité et la fiabilité du score.",
+    "transition": "Voyons comment la plateforme et le service se partagent le travail.",
+    "durationSeconds": 31
+  },
+  {
+    "number": 11,
+    "id": "slide-14",
+    "narration": "À gauche, la plateforme garde l’accès et le parcours officiel : écrans, droits, grille, suivi. À droite, le service analytique apporte contrôles et assistance, à partir des données du dossier en lecture seule. Ses appels à un modèle de langage externe restent à valider pour la confidentialité.",
+    "transition": "Je reprends BEMA pour montrer cette aide dans le parcours.",
+    "durationSeconds": 29
+  },
+  {
+    "number": 12,
+    "id": "slide-16",
+    "narration": "BEMA décrit son besoin dans le conseiller de guichet. Le conseiller écarte les dispositifs incompatibles, puis explique sa proposition : les requêtes individuelles et un appel à projets ouvert. Il oriente, sans promettre ni éligibilité ni financement.",
+    "transition": "Reste à préciser ce qu’elle attend de la formation.",
+    "durationSeconds": 24
+  },
+  {
+    "number": 13,
+    "id": "slide-18",
+    "narration": "BEMA demande un conseil sur son dossier. Le conseiller relie le résultat attendu au cahier des charges et propose une cible mesurable : neuf contrôles sur dix lors d’un examen en fin de formation. À elle de la vérifier.",
+    "transition": "Passons aux pièces du dossier.",
+    "durationSeconds": 23
+  },
+  {
+    "number": 14,
+    "id": "slide-20",
+    "narration": "J’ai testé le contrôle avec un CV incomplet. Il signale quatre points à corriger : dates, sections, mise en page et signature. Il vérifie la structure du document, pas les compétences du formateur. Je remplace ensuite le fichier.",
+    "transition": "J’élargis aux autres pièces.",
+    "durationSeconds": 22
+  },
+  {
+    "number": 15,
+    "id": "slide-21",
+    "narration": "Les trois annexes sont présentes : plan annuel, lettre de demande et CV devenu conforme. Le contrôle indique « Dossier cohérent » : ce n’est pas une décision, la demande reste en brouillon. Place à la démonstration, côté entreprise puis côté évaluateur.",
+    "transition": "Après cette démonstration, voyons ce que les essais ne prouvent pas encore.",
+    "durationSeconds": 20
+  },
+  {
+    "number": 16,
+    "id": "slide-25",
+    "narration": "Le modèle prédictif a une limite. Sur 100 rejets réels, il en retrouve environ 40 au test classique, mais seulement 5 à 8 sur des dossiers plus récents : il ne faut pas s’y fier pour détecter les rejets. L’utilité des autres aides pour les équipes reste à mesurer. Enfin, les appels à un modèle externe ne servent qu’aux tests : leur usage en production exige l’autorisation de la direction et une validation juridique.",
+    "transition": "Reste à mesurer ces aides dans le travail réel.",
+    "durationSeconds": 41
+  },
+  {
+    "number": 17,
+    "id": "slide-27",
+    "narration": "Je propose un pilote : comparer des dossiers similaires, avec et sans assistance. On suivrait trois choses : la qualité du dépôt (complétude, réserves évitables), la qualité de l’aide (constats corrects, problèmes importants manqués) et l’effort de traitement (temps actif hors attentes, cycles de correction). Ce pilote reste à mener.",
+    "transition": "Il dira quoi améliorer ou déployer.",
+    "durationSeconds": 28
+  },
+  {
+    "number": 18,
+    "id": "slide-28",
+    "narration": "En production : l’historique, la messagerie et le tableau de bord. En préproduction, c’est-à-dire en test sur le serveur du FMFP : le score, les assistants et les dossiers comparables. Pour le contrôle du CV et les alertes, l’activation reste à confirmer. Je commencerais par valider ces aides avec les équipes, puis j’approfondirais l’aide au dépôt.",
+    "transition": "Je peux maintenant résumer l’apport du stage.",
+    "durationSeconds": 31
+  },
+  {
+    "number": 19,
+    "id": "slide-29",
+    "narration": "J’ai conçu, intégré et testé ces aides, de l’orientation à l’évaluation, à partir de données de dossiers réels. Les essais confirment leur fonctionnement technique ; il reste à mesurer leur effet sur la qualité des dossiers et le temps de travail. J’ai aussi appris à les intégrer dans un parcours déjà utilisé. L’IA éclaire le dossier, l’humain garde la décision. Merci pour votre attention.",
+    "transition": "",
+    "durationSeconds": 32
+  }
+]

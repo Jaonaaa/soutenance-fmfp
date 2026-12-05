@@ -1,4 +1,4 @@
-# Démonstration vidéo FMFP · 5 min 38
+# Démonstration vidéo FMFP · 5 min 45
 
 Le montage courant réunit les trois prises dans cet ordre : orientation, dépôt du dossier, évaluation. Un aperçu des conditions du guichet suit la recommandation. Deux cartons de 2,4 secondes annoncent les changements de point de vue. Le fichier complet est `video/out/1&2&3.mp4` ; il est aussi intégré au tiroir « Chronologie vidéo » de la préparation de soutenance.
 
@@ -16,127 +16,131 @@ L’entreprise textile BEMA veut former douze agents de production à la sécuri
 
 **00:07–00:14**
 
-Elle utilise le conseiller de guichet, décrit son besoin et indique son budget.
+Pour cela, elle s’adresse au conseiller de guichet : elle décrit son besoin et indique son budget.
 
 **00:14–00:22**
 
-Le conseiller recommande ensuite le guichet des requêtes individuelles, et présente l’appel ouvert.
+À partir de ces éléments, le conseiller recommande le guichet des requêtes individuelles et présente l’appel ouvert.
 
 **00:22–00:29**
 
-Elle consulte ensuite les conditions de ce guichet, car chaque guichet a les siennes : cotisations à jour et droit de tirage suffisant, c’est-à-dire le montant qu’elle peut mobiliser.
+Avant d’aller plus loin, elle consulte les conditions de ce guichet, car chaque guichet a les siennes : cotisations à jour et droit de tirage suffisant, c’est-à-dire le montant qu’elle peut mobiliser.
 
 ### Transition 1 · montage 0:29–0:32
 
 Silence — carton « On prépare la demande ».
 
-### Clip 2 · Dépôt et contrôles · montage 0:32–2:42
+### Clip 2 · Dépôt et contrôles · montage 0:32–2:49
 
 **00:00–00:14**
 
-BEMA choisit l’appel que le conseiller a recommandé. L’entreprise crée sa demande, donne un intitulé au projet et commence à remplir les rubriques.
+BEMA retient l’appel recommandé par le conseiller, crée sa demande, donne un intitulé au projet et commence à remplir les rubriques.
 
 **00:14–00:27**
 
-Elle indique d’abord les dates prévues de la formation, puis justifie son besoin. Dans les retombées attendues, elle écrit que les équipes seront mieux formées.
+Viennent d’abord les dates de la formation, puis la justification du besoin. Dans les retombées attendues, elle écrit seulement que les équipes seront mieux formées.
 
-**00:27–00:43**
+**00:27–00:41**
 
-BEMA choisit une formation en présentiel pour douze personnes. Dans le cahier des charges, elle décrit le module et fixe la cible de l’examen : au moins neuf contrôles sur dix correctement appliqués en situation.
+Vient ensuite la formation elle-même : en présentiel, pour douze personnes. Dans le cahier des charges, elle crée le module, puis le détaille : poste visé et objectif d’apprentissage.
 
-**00:43–00:57**
+**00:41–00:50**
 
-Elle répartit les participants, puis complète le budget : le coût de la formation, les frais pédagogiques, et la part de l’entreprise et celle du FMFP. Puis les annexes.
+Et surtout, le critère de mesure : au moins neuf contrôles sur dix correctement appliqués en situation. Elle précise enfin les durées, le formateur et le lieu de la formation.
 
-**00:57–01:03**
+**00:50–01:04**
 
-Avant de continuer, BEMA demande au conseiller IA de relire son dossier.
+Les participants répartis, elle passe au budget : coût de la formation, frais pédagogiques, part de l’entreprise et part du FMFP. Il ne reste que les annexes.
 
-**01:03–01:12**
+**01:04–01:10**
 
-Le conseiller IA juge trop vague le résultat attendu de la rubrique « Retombées attendues » ; il rappelle la cible de neuf sur dix et signale le CV manquant.
+Le dossier est presque complet : avant d’aller plus loin, elle demande au conseiller IA de le relire.
 
-**01:12–01:25**
+**01:10–01:19**
 
-BEMA remplace le texte vague par cette cible dans « Retombées attendues ». La demande et le cahier des charges décrivent maintenant le même résultat, mesurable.
+Sa réponse est nette : le résultat attendu est trop vague. Il rappelle la cible de neuf sur dix et signale qu’il manque le CV.
 
-**01:25–01:32**
+**01:19–01:32**
 
-Elle relance la vérification : le CV manquant empêche toujours l’envoi du dossier.
+Elle remplace donc le texte vague par cette cible : la demande et le cahier des charges décrivent désormais le même résultat, mesurable.
 
 **01:32–01:39**
 
-L’entreprise ajoute un premier CV : le contrôle le marque aussitôt « à corriger ».
+Elle relance alors la vérification : l’absence de CV bloque toujours l’envoi.
 
-**01:39–01:47**
+**01:39–01:46**
 
-La vérification signale quatre points à corriger, dont les dates et la signature.
+Elle ajoute donc un premier CV, mais le contrôle le marque aussitôt « à corriger ».
 
-**01:47–02:02**
+**01:46–01:54**
 
-Les pièces étaient présentes, mais pas conformes. BEMA remplace donc le CV par une version qui suit le modèle demandé ; le contrôle porte sur la structure du document.
+Il relève quatre points à corriger, dont les dates et la signature.
 
-**02:02–02:10**
+**01:54–02:09**
 
-Elle relance une dernière vérification : « Dossier cohérent ». C’est une indication sur l’ensemble du dossier, pas une décision finale. Ensuite, BEMA peut attendre un peu ou envoyer son dossier à l’équipe du FMFP. Dans cette démonstration, rien n’est envoyé.
+Autrement dit, les pièces sont présentes, mais pas conformes : elle remplace le CV par une version qui suit le modèle demandé, le contrôle portant sur la structure du document.
 
-### Transition 2 · montage 2:42–2:44
+**02:09–02:17**
+
+Une dernière vérification affiche « Dossier cohérent » : c’est une indication sur l’ensemble du dossier, pas une décision. Elle pourrait alors attendre ou envoyer son dossier au FMFP ; ici, rien n’est envoyé.
+
+### Transition 2 · montage 2:49–2:51
 
 Silence — carton « Place à l’évaluation ».
 
-### Clip 3 · Évaluation assistée · montage 2:44–5:38
+### Clip 3 · Évaluation assistée · montage 2:51–5:45
 
 **00:00–00:15**
 
-Côté FMFP, l’évaluateur ouvre un dossier de test qui reprend le cas de BEMA, puis l’espace d’aide à l’évaluation, qui regroupe cinq outils pour préparer son avis.
+Côté FMFP, l’évaluateur ouvre le dossier qui reprend le cas de BEMA, puis l’espace d’aide à l’évaluation, qui regroupe cinq outils pour préparer son avis.
 
 **00:15–00:35**
 
-Le score indicatif donne un premier repère, en trois valeurs. 100 est la probabilité du modèle, arrondie. 89 applique ensuite les règles du FMFP : quelques remarques font baisser le score, sans l’éliminer. 29 sur 50 est l’avis de la grille : l’assistant d’évaluation ne peut pas encore tout noter, car certaines informations ne lui sont pas accessibles. Ce n’est pas un dossier mauvais : il manque des données, qui demandent une intervention humaine ou une recherche externe. Aucune de ces valeurs n’est la décision.
+Il commence par « Analyse du dossier », où le score indicatif donne un premier repère, en trois valeurs. 100 est la probabilité du modèle, arrondie. 89 y ajoute les règles du FMFP, qui font baisser le score sans l’éliminer. 29 sur 50 est l’avis de la grille : certaines informations lui manquent, donc l’assistant d’évaluation ne peut pas encore tout noter. Ce n’est pas un dossier mauvais : il manque des données, qui demandent une intervention humaine ou une recherche externe. Aucune de ces valeurs n’est la décision.
 
 **00:35–00:46**
 
-Un critère est marqué « À compléter » : celui du plan annuel de formation. L’évaluateur ouvre le détail pour comprendre pourquoi.
+Dans cette même analyse, un critère est marqué « À compléter » : celui du plan annuel de formation. Pour comprendre pourquoi, l’évaluateur ouvre le détail.
 
 **00:46–01:02**
 
-Il lit le plan et la lettre ; une preuve partielle doit être confirmée par l’évaluateur. Plus bas, chaque critère est relié à ses sources, et la grille reste vide.
+Il y retrouve le plan et la lettre. Ces documents ne couvrent qu’une partie de ce qui est demandé : c’est donc à lui de vérifier le reste et de confirmer le critère. Plus bas, chaque critère est relié à ses sources, et la grille reste vide.
 
 **01:02–01:12**
 
-Il passe ensuite au contrôle de cohérence. Dans ce cas, l’outil ne signale aucun écart net entre la formation et son module.
+Il passe ensuite à « Cohérence du projet », qui, dans ce cas, ne signale aucun écart net entre la formation et son module.
 
 **01:12–01:22**
 
-Il ouvre le module : poste visé, objectifs, compétences, puis participants et cible de neuf contrôles sur dix.
+Pour en avoir le cœur net, il ouvre le module : poste visé, objectifs, compétences, puis participants et cible de neuf contrôles sur dix.
 
 **01:22–01:37**
 
-Il consulte ensuite les dossiers comparables, déjà décidés. L’outil explique le rapprochement, par exemple une finalité de formation proche, sans en faire une preuve de qualité.
+Vient ensuite l’outil « Dossiers comparables », qui présente des dossiers déjà décidés. Il explique chaque rapprochement, par exemple une finalité de formation proche, sans en faire une preuve de qualité.
 
 **01:37–01:50**
 
-Dans le calendrier prévu, il compare la durée : seize heures pour ce dossier, cent quarante pour le précédent. Le pourcentage de similarité mesure la ressemblance des textes, pas la qualité du dossier.
+Leur calendrier est pourtant très différent : seize heures pour ce dossier, cent quarante pour le précédent. Quant au pourcentage de similarité, il mesure la ressemblance des textes, pas la qualité du dossier.
 
 **01:50–02:02**
 
-Il demande à l’assistant d’évaluation ce qui étaye la pertinence et quoi vérifier. L’assistant d’évaluation répond à partir de la grille, avec les points à surveiller.
+Il se tourne alors vers « Assistant du dossier » pour demander ce qui étaye la pertinence et quoi vérifier. L’assistant répond à partir de la grille, avec les points à surveiller.
 
 **02:02–02:10**
 
-Il ouvre la proposition d’appréciation. L’appréciation est le commentaire de l’évaluateur sur son jugement du dossier. L’outil peut la générer automatiquement par IA, mais l’évaluateur doit toujours relire et vérifier ce qui est correct. Ici, on voit les critères qu’une appréciation doit couvrir, en commençant par la pertinence.
+Reste l’avis : avec « Appréciation IA », il obtient un brouillon de son commentaire, qu’il doit toujours relire et vérifier.
 
 **02:10–02:29**
 
-Dans la rubrique « Pertinence », il demande une reformulation en deux phrases, centrée sur la sécurité et les finitions, sans chiffre absent du dossier. L’outil propose un texte modifiable, que l’évaluateur vérifie avant de l’appliquer.
+Dans la rubrique « Pertinence », il demande donc une reformulation en deux phrases, centrée sur la sécurité et les finitions, sans chiffre absent du dossier. L’outil propose un texte modifiable, que l’évaluateur vérifie avant de l’appliquer.
 
 **02:29–02:42**
 
-Après relecture, il applique la proposition à la rubrique, puis l’insère comme appréciation, qu’il peut encore modifier. Il garde la main sur le texte.
+Une fois le texte relu, il applique la proposition à la rubrique, puis l’insère comme appréciation, qu’il peut encore modifier : il garde la main sur le texte.
 
 **02:42–02:54**
 
-Il enregistre son commentaire en brouillon. La grille reste vide : l’outil a aidé à préparer l’avis, mais la décision suit le circuit habituel. Cette démonstration montre le parcours ; elle ne juge pas la qualité du dossier.
+Il enregistre enfin son commentaire en brouillon. La grille reste vide : l’outil a aidé à préparer l’avis, mais la décision suit le circuit habituel. Cette démonstration montre le parcours ; elle ne juge pas la qualité du dossier.
 
 ## Repères de réalisation
 

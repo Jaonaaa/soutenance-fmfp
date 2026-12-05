@@ -3,3 +3,7 @@
 /node_modules/
 /dist/
 /img/figure-05-dossier-annotated.png
+*.mp4
+*.key
+/exports/archive-avant-19-diapositives/
+/exports/final/sauvegardes/
